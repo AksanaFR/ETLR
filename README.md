@@ -61,6 +61,14 @@ A publicação inclui prólogo, epílogo, pós-epílogo, modelos conceituais, re
 - [Publicação acadêmica no Zenodo](https://doi.org/10.5281/zenodo.24891577)
 - [Preservação documental no Internet Archive](https://archive.org/details/etlr-volume-petreo-i)
 
+### AETLR — Artigo científico candidato v0.3
+
+**Quem veio primeiro? A Física ou a Filosofia? Uma demonstração lógico-relacional de como a própria lógica ontológica descreve a mesma realidade física.**
+
+Ravena Bazzotti Minussi · 7 de dezembro de 2026 · 9 páginas · 6 equações numeradas.
+
+[Abrir o PDF científico](aetlr/AETLR-Artigo-Candidato-v0.3.pdf) · [Referência no portal](https://aksanafr.github.io/ETLR/#aetlr)
+
 ## 4. A jornada investigativa
 
 ### Livro I — Universo

@@ -1,5 +1,9 @@
 # Alterações da distribuição pública ETLR
 
+## AETLR — Artigo candidato v0.3 · 7 de dezembro de 2026
+
+Adiciona o PDF científico de nove páginas em `aetlr/AETLR-Artigo-Candidato-v0.3.pdf`, com equações numeradas. Inclui o acesso ao artigo na página inicial e no README, ao lado do Volume Pétreo I.
+
 ## Volume Pétreo I · 7 de dezembro de 2026
 
 O PDF integral do Volume Pétreo I passa a abrir o repositório e o GitHub Pages. As candidatas 1.0 e 1.1 passam a integrar o acervo em older_versions, com os endereços históricos preservados.
