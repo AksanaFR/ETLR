@@ -1,5 +1,9 @@
 # Alterações da distribuição pública ETLR
 
+## Volume Pétreo I · 7 de dezembro de 2026
+
+O PDF integral do Volume Pétreo I passa a abrir o repositório e o GitHub Pages. As candidatas 1.0 e 1.1 passam a integrar o acervo em older_versions, com os endereços históricos preservados.
+
 ## Coerência da página inicial do GitHub Pages — 28 de novembro de 2026
 
 - Atualiza para 1.1 CANDIDATA o título do navegador, o cabeçalho e o aviso científico que ainda indicavam 1.0. Os links principais já apontavam para a 1.1.
