@@ -1,16 +1,236 @@
-# ETLR — Volume Pétreo I
+# ETLR — Espaço · Tempo · Ligação · Relação
 
-**Universo, Espaço, Indivíduo e Temporalidade**  
+### Programa independente e continuado de investigação em metafísica e ontologia relacional
+
+**Ravena Bazzotti Minussi**
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891577.svg)](https://doi.org/10.5281/zenodo.24891577)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--5522--6982-A6CE39)](https://orcid.org/0009-0002-5522-6982)
+
+---
+
+*O Universo é nossa referência primordial. A relacionalidade é nossa questão. A continuidade é nossa jornada.*
+
+## 1. O que é a ETLR?
+
+A ETLR é um programa independente de investigação filosófica dedicado à compreensão das possíveis condições relacionais fundamentais da existência e de suas transformações através das diferentes manifestações da realidade.
+
+Constituída mediante uma abordagem transdisciplinar, a investigação estabelece interlocuções entre metafísica, ontologia, física, matemática, biologia, ciências cognitivas, ciências sociais e sistemas complexos.
+
+Seu propósito não é reduzir essas diferentes manifestações a um único mecanismo explicativo, mas investigar aquilo que pode permanecer reconhecível através de suas diferenciações, composições e transformações.
+
+## 2. A questão fundamental
+
+> Existe um fundamento ontológico relacional, comum às diferentes manifestações da realidade, cuja transformação e composição constituem novas individualidades, espacialidades, temporalidades e possibilidades de existência?
+
+A essa questão associa-se outra, inseparável da primeira:
+
+> Como esse fundamento permaneceria reconhecível através das próprias transformações que produzem a diversidade da realidade?
+
+A genealogia das organizações constitui um caminho dessa investigação, não seu destino definitivo.
+
+A ETLR procura compreender aquilo que as transformações relacionais podem revelar acerca da própria constituição da existência.
+
+## 3. A obra fundacional
+
+### ETLR — Volume Pétreo I
+
+**Universo, Espaço, Indivíduo e Temporalidade**
+
 Ravena Bazzotti Minussi · 2026
 
-[Visitar o site](https://aksanafr.github.io/ETLR/) · [Ler no navegador](https://aksanafr.github.io/ETLR/volume-petreo-i/ETLR-Volume-Petreo-I.html) · [Abrir o PDF integral](https://aksanafr.github.io/ETLR/volume-petreo-i/ETLR-Volume-Petreo-I.pdf)
+O Volume Pétreo I consolida o primeiro grande percurso investigativo da ETLR. A obra parte do Universo como referência primordial, particulariza as perspectivas da existência e retorna à origem mediante as aquisições produzidas ao longo de suas jornadas.
 
-Esta monografia filosófica acompanha a investigação desde o Universo como referência primordial, através de Espaço, Indivíduo e Temporalidade, até o retorno à origem. A edição digital escura reúne o prólogo, os cinco livros, 36 capítulos, o epílogo, o pós-epílogo, o glossário, o índice de notações e a bibliografia.
+| Patrimônio editorial | Quantidade |
+|---|---:|
+| Páginas | 288 |
+| Livros | 5 |
+| Capítulos | 36 |
+| Figuras editoriais | 86 |
+| Inserções gráficas | 109 |
+| Tabelas | 18 |
+| Obras bibliográficas | 49 |
 
-O [arquivo do volume](volume-petreo-i/ETLR-Volume-Petreo-I.pdf) tem 288 páginas e 3.826.856 bytes. SHA-256: 23fc2529be813476db61a94608ce40bfe23972640961d33f58c460987a7146bf
+A publicação inclui prólogo, epílogo, pós-epílogo, modelos conceituais, representações matemáticas, exemplos científicos, glossário conceitual e índice de símbolos e notações.
 
-## Versões anteriores
+### Acesso à obra
 
-As candidatas 1.1 e 1.0, o volume EDIT-02 R4 e o experimento ETLR-MO-02 estão no [acervo histórico](older_versions/). O [índice do acervo](https://aksanafr.github.io/ETLR/older_versions/) reúne as leituras, os PDFs e seus dados de citação. Os caminhos públicos anteriores continuam disponíveis para compatibilidade com referências já publicadas.
+- [Portal oficial da ETLR](https://aksanafr.github.io/ETLR/)
+- [Leitura integral no navegador](https://aksanafr.github.io/ETLR/volume-petreo-i/ETLR-Volume-Petreo-I.html)
+- [PDF integral — edição digital escura](https://aksanafr.github.io/ETLR/volume-petreo-i/ETLR-Volume-Petreo-I.pdf)
+- [Publicação acadêmica no Zenodo](https://doi.org/10.5281/zenodo.24891577)
+- [Preservação documental no Internet Archive](https://archive.org/details/etlr-volume-petreo-i)
 
-[Créditos e licenças das fontes tipográficas](volume-petreo-i/fontes/)
+## 4. A jornada investigativa
+
+### Livro I — Universo
+
+A totalidade como referência primordial da investigação. A concepção do espaço-indivíduo primordial e a diferenciação investigativa das perspectivas espacial, individual e temporal.
+
+### Livro II — Espaço
+
+A investigação do domínio, da estrutura, da admissibilidade e das interfaces relacionais. A constituição e coexistência de diferentes espacialidades.
+
+### Livro III — Indivíduo
+
+A investigação da unidade, da constituição, da potencialidade, da funcionalidade, da autonomia e das capacidades de participação relacional.
+
+### Livro IV — Temporalidade
+
+A investigação das realizações, continuidades e transformações relacionais. A articulação de relações, a integração coletiva, as genealogias constitutivas e a emergência de novas possibilidades de existência.
+
+### Livro V — O retorno à origem
+
+A reconsideração do Universo mediante as aquisições produzidas pelas jornadas anteriores. A investigação dos co-universos, da reciprocidade constitutiva, do retorno generativo e da possível identificação da relacionalidade como fundamento ontológico.
+
+## 5. Horizonte conceitual
+
+Entre os principais objetos de investigação desenvolvidos pela ETLR encontram-se:
+
+- Espaço-indivíduo primordial.
+- Espacialidades relacionais.
+- Individualidade e multiplicidade.
+- Admissibilidade compartilhada.
+- Potencialidade relacional.
+- Funcionalidade e exercício.
+- Integração e constituição coletiva.
+- Abstração e representação.
+- Sincronicidade, causalidade e continuidade.
+- Paradoxo relacional Espaço–Indivíduo.
+- Co-universos e autonomia relativa.
+- Genealogia das transformações relacionais.
+- Filiação e retorno generativo.
+- Relacionalidade como possível fundamento ontológico.
+
+Essas caracterizações constituem um patrimônio investigativo aberto à crítica, à particularização, à formalização e à revisão.
+
+## 6. Metodologia e estatuto epistemológico
+
+A ETLR distingue quatro dimensões fundamentais de seu desenvolvimento:
+
+- Investigação filosófica e elaboração conceitual.
+- Formulação de hipóteses investigativas.
+- Construção e avaliação de representações formais.
+- Confrontação com conhecimento e evidências científicas.
+
+Uma correspondência estrutural entre fenômenos distintos não demonstra, isoladamente, a existência de um fundamento ontológico comum.
+
+Da mesma forma, a consistência matemática de uma representação não estabelece necessariamente sua realização material.
+
+A ETLR não se apresenta como uma teoria física unificada demonstrada, nem como uma explicação definitiva da existência. Constitui um programa investigativo cuja continuidade permanece aberta.
+
+## 7. Investigação humano–IA
+
+O desenvolvimento da ETLR incorpora metodologias de investigação assistida por inteligência artificial.
+
+Ferramentas da OpenAI, incluindo ChatGPT e Codex, participaram dos processos de diálogo investigativo, elaboração textual e gráfica, formalização auxiliar, recuperação documental, apoio à verificação bibliográfica e composição editorial.
+
+O processo investigativo conserva registros de proveniência, manifestações autorais, objeções, reformulações e decisões de homologação.
+
+A inteligência artificial participa como instrumento de investigação e elaboração assistida, enquanto a orientação intelectual, as deliberações autorais e a responsabilidade pela publicação permanecem com a autora.
+
+Essa metodologia também constitui uma dimensão de interesse investigativo: a transformação das possibilidades de produção, organização e continuidade do conhecimento mediante relações entre inteligência humana e artificial.
+
+## 8. Continuidade do programa
+
+O Volume Pétreo I constitui o fundamento conceitual da ETLR, não o encerramento de sua investigação.
+
+Entre os horizontes de desenvolvimento encontram-se:
+
+| Eixo | Horizonte investigativo |
+|---|---|
+| Fundamentação comparativa | Reconhecimento de antecedentes, convergências e divergências teóricas. |
+| Formalização relacional | Investigação de estruturas matemáticas e linguagens relacionais multiescalares. |
+| Motor ETLR | Desenvolvimento experimental de mecanismos computacionais de investigação relacional. |
+| Interface ETLR | Exploração, representação e interação com estruturas relacionais. |
+| Biblioteca de Experiências | Organização e preservação de modelos, experimentos e resultados. |
+| Caderno científico-documental | Fundamentação especializada e recuperação genealógica da investigação. |
+| Volumes especializados | Particularização e aprofundamento das aquisições conceituais. |
+
+Esses horizontes representam linhas de continuidade investigativa, não resultados científicos previamente demonstrados.
+
+## 9. Arquivo histórico e proveniência
+
+A ETLR preserva sua genealogia documental.
+
+As versões anteriores não são eliminadas pela constituição de novas edições. Permanecem disponíveis como testemunhos do desenvolvimento conceitual, metodológico e experimental.
+
+O acervo histórico compreende:
+
+- Candidata 1.0.
+- Candidata 1.1.
+- Volume EDIT-02 R4.
+- Experimento ETLR-MO-02.
+
+[Consultar o acervo histórico](https://aksanafr.github.io/ETLR/older_versions/)
+
+Os caminhos públicos anteriores são preservados para garantir a continuidade das referências existentes.
+
+## 10. Integridade da edição
+
+| Propriedade | Identificação |
+|---|---|
+| Arquivo | ETLR-Volume-Petreo-I.pdf |
+| Edição | Digital escura |
+| Ano | 2026 |
+| Idioma | Português brasileiro |
+| Páginas | 288 |
+| Tamanho | 3.826.856 bytes |
+| DOI | 10.5281/zenodo.24891577 |
+
+SHA-256 da edição disponibilizada no GitHub Pages:
+
+`23fc2529be813476db61a94608ce40bfe23972640961d33f58c460987a7146bf`
+
+## 11. Como citar
+
+MINUSSI, Ravena Bazzotti. **ETLR — Volume Pétreo I: Universo, Espaço, Indivíduo e Temporalidade.** 2026. 288 p. DOI: https://doi.org/10.5281/zenodo.24891577.
+
+## 12. Sobre a autora
+
+Ravena Bazzotti Minussi é pesquisadora independente com trajetória acadêmica e profissional multidisciplinar, abrangendo ciências da saúde, Educação Física, Enfermagem, epidemiologia, desenvolvimento de software e estudos em Astrofísica na Universidade Federal do Rio Grande do Sul (UFRGS).
+
+Idealizadora e autora da ETLR, dedica-se à investigação das possíveis condições relacionais da existência, suas transformações e suas manifestações através de diferentes domínios do conhecimento.
+
+[Identificação acadêmica — ORCID](https://orcid.org/0009-0002-5522-6982)
+
+## 13. Licenciamento
+
+A disponibilização pública da obra observa as condições de licenciamento estabelecidas para suas respectivas edições.
+
+A licença da obra filosófica, as licenças dos componentes computacionais e as licenças dos recursos tipográficos possuem alcances próprios e devem ser consideradas separadamente.
+
+Consultar os registros de publicação e os créditos presentes no repositório.
+
+---
+
+## International Overview
+
+**ETLR — Space, Time, Link and Relation**
+
+ETLR is an independent and continuing philosophical research program dedicated to metaphysics, relational ontology and the transformation of relational structures across different domains of reality.
+
+Its central question concerns the possible existence of a common relational ontological foundation whose transformations and compositions constitute new individuals, spatialities, temporalities and possibilities of existence.
+
+The foundational monograph, *Volume Pétreo I: Universe, Space, Individual and Temporality*, develops this investigation through five books, 36 chapters and 288 pages.
+
+The research integrates philosophical inquiry, mathematical representations and scientific knowledge while maintaining explicit distinctions between conceptual hypotheses, formal consistency and empirical evidence.
+
+ETLR also incorporates human-directed, AI-assisted research methodologies, preserving intellectual responsibility, methodological transparency and documentary provenance.
+
+The program remains open to academic dialogue, critical examination, comparative research, mathematical formalization and experimental development.
+
+**Author:** Ravena Bazzotti Minussi
+
+**Publication language:** Brazilian Portuguese
+
+**DOI:** https://doi.org/10.5281/zenodo.24891577
+
+**ORCID:** https://orcid.org/0009-0002-5522-6982
+
+**Official website:** https://aksanafr.github.io/ETLR/
+
+---
+
+*Ad continuum.*
+etlr metaphysics relational-ontology philosophy philosophy-of-science complex-systems emergence relational-structures independent-research open-research ai-assisted-research human-ai-collaboration transdisciplinary-research mathematical-modeling
