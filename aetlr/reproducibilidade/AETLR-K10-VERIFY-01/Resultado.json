@@ -1,0 +1,526 @@
+{
+  "id": "AETLR-K10-VERIFY-01",
+  "artigo": "10.5281/zenodo.24977314",
+  "versao_artigo": "v7",
+  "estatuto": "Verificação computacional posterior da construção publicada; sem simulações dinâmicas.",
+  "resultado": "APROVADO",
+  "comparacao": {
+    "K4": {
+      "participantes": 4,
+      "referencias_por_individuo": 9,
+      "referencias_por_parceria": 3,
+      "parceiros_por_individuo": 3,
+      "parcerias": 6,
+      "contextos": 18,
+      "incidencias": 36,
+      "disponibilidades_restantes": 0
+    },
+    "K10": {
+      "participantes": 10,
+      "referencias_por_individuo": 9,
+      "referencias_por_parceria": 1,
+      "parceiros_por_individuo": 9,
+      "parcerias": 45,
+      "contextos": 45,
+      "incidencias": 90,
+      "disponibilidades_restantes": 0
+    }
+  },
+  "emparelhamentos": [
+    {
+      "k": 0,
+      "referencia": "XX",
+      "pares": [
+        [
+          "∞",
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "k": 1,
+      "referencia": "XY",
+      "pares": [
+        [
+          "∞",
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "k": 2,
+      "referencia": "XZ",
+      "pares": [
+        [
+          "∞",
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "k": 3,
+      "referencia": "YX",
+      "pares": [
+        [
+          "∞",
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "referencia": "YY",
+      "pares": [
+        [
+          "∞",
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "referencia": "YZ",
+      "pares": [
+        [
+          "∞",
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "referencia": "ZX",
+      "pares": [
+        [
+          "∞",
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "referencia": "ZY",
+      "pares": [
+        [
+          "∞",
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "referencia": "ZZ",
+      "pares": [
+        [
+          "∞",
+          8
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  ],
+  "cobertura": [
+    {
+      "individuo": "∞",
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 0,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 1,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 2,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 3,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 4,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 5,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 6,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 7,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    },
+    {
+      "individuo": 8,
+      "referencias": [
+        "XX",
+        "XY",
+        "XZ",
+        "YX",
+        "YY",
+        "YZ",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "parceiros": 9
+    }
+  ],
+  "tabela_progressiva": [
+    {
+      "N": 1,
+      "R": 0,
+      "C": 0,
+      "D": 9,
+      "limite_referencias_por_individuo": 0,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 2,
+      "R": 1,
+      "C": 2,
+      "D": 16,
+      "limite_referencias_por_individuo": 1,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 3,
+      "R": 3,
+      "C": 6,
+      "D": 21,
+      "limite_referencias_por_individuo": 2,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 4,
+      "R": 6,
+      "C": 12,
+      "D": 24,
+      "limite_referencias_por_individuo": 3,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 5,
+      "R": 10,
+      "C": 20,
+      "D": 25,
+      "limite_referencias_por_individuo": 4,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 6,
+      "R": 15,
+      "C": 30,
+      "D": 24,
+      "limite_referencias_por_individuo": 5,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 7,
+      "R": 21,
+      "C": 42,
+      "D": 21,
+      "limite_referencias_por_individuo": 6,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 8,
+      "R": 28,
+      "C": 56,
+      "D": 16,
+      "limite_referencias_por_individuo": 7,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 9,
+      "R": 36,
+      "C": 72,
+      "D": 9,
+      "limite_referencias_por_individuo": 8,
+      "fechamento_completo_possivel": false
+    },
+    {
+      "N": 10,
+      "R": 45,
+      "C": 90,
+      "D": 0,
+      "limite_referencias_por_individuo": 9,
+      "fechamento_completo_possivel": true
+    }
+  ],
+  "controles_negativos": [
+    {
+      "nome": "remover emparelhamento",
+      "rejeitado": true
+    },
+    {
+      "nome": "repetir referencia",
+      "rejeitado": true
+    },
+    {
+      "nome": "remover parceria",
+      "rejeitado": true
+    },
+    {
+      "nome": "duplicar parceria",
+      "rejeitado": true
+    },
+    {
+      "nome": "trocar emparelhamentos mantendo cobertura interna",
+      "rejeitado": true
+    }
+  ],
+  "cardinalidade_minima": {
+    "K4": 4,
+    "K10": 10,
+    "justificativa": "Com um parceiro distinto por referência e nove referências, N-1 >= 9; K10 realiza a cota. Para K4, três referências por parceria exigem N-1 >= 3."
+  }
+}
