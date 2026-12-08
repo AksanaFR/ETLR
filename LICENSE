@@ -1,36 +1,74 @@
-ETLR — Álgebra Espaço-Temporal Lógico-Relacional
-Volume I — Constituição, fronteira e continuidade do indivíduo
+ETLR — Espaço · Tempo · Ligação · Relação
+AETLR — Álgebra Espaço–Tempo Lógico Relacional
 
 LICENÇA DE CONTEÚDO / CONTENT LICENSE
+© 2026 Ravena Bazzotti Minussi
 
-O texto autoral e as figuras originais identificadas como integrantes da edição
-pública do Volume I da ETLR são disponibilizados sob a licença:
+O conteúdo autoral das edições públicas da ETLR e da AETLR é
+disponibilizado sob a licença:
 
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
 (CC BY-NC-ND 4.0)
 
-Identificador: CC BY-NC-ND 4.0
+Identificador: CC-BY-NC-ND-4.0
 Texto jurídico oficial (prevalece sobre este aviso):
 https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
 Resumo em português (não substitui o texto jurídico):
 https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br
 
-Atribuição: © 2026, titular dos direitos autorais identificado na edição
-pública homologada. A forma bibliográfica do nome autoral será informada na
-folha de rosto; a presente decisão de licença já está confirmada.
-
 ESCOPO / SCOPE
-- Aplica-se somente ao texto autoral e às figuras originais sobre os quais a
-  autora detenha os direitos necessários para conceder a licença.
-- Não concede licença sobre conteúdo de terceiros, marcas, material privado,
-  documentação de auditoria ou recursos não identificados como licenciados.
-- Não se aplica automaticamente a código-fonte ou implementações de software,
-  que exigirão uma declaração de licença separada.
-- Não concede direitos exclusivos sobre hipóteses, ideias, métodos ou
-  princípios matemáticos descritos na obra.
 
-Este aviso incorpora por referência a licença Creative Commons acima. Para
-condições, exceções e limites completos, consulte o texto jurídico oficial.
+- Abrange os textos autorais e as figuras originais das edições públicas
+  da ETLR e da AETLR, incluindo livros, volumes, artigos, preprints,
+  ensaios, versões históricas, materiais editoriais e documentação
+  científica autoral destinada à publicação, sobre os quais a autora
+  detenha os direitos necessários para conceder a licença.
+- Inclui o Volume Pétreo I da ETLR (DOI 10.5281/zenodo.24891577) e o
+  preprint v7 da AETLR (DOI 10.5281/zenodo.24977314), sem prejuízo das
+  condições específicas já aplicáveis às respectivas publicações.
+- Permite copiar e redistribuir o conteúdo licenciado para fins não
+  comerciais, com atribuição apropriada e indicação da licença, sem
+  distribuir versões derivadas, conforme o texto jurídico oficial.
+- Não concede licença sobre materiais de terceiros, marcas, recursos
+  tipográficos, material privado, documentação de auditoria, dados
+  experimentais brutos ou outros recursos não identificados como
+  conteúdo licenciado.
+- Não se aplica automaticamente a código-fonte, scripts de reprodução,
+  verificadores, motores, interfaces ou outras implementações de
+  software. Esses componentes obedecem às licenças específicas que
+  os acompanham; na ausência de licença específica, este aviso não
+  concede autorização adicional de uso, modificação ou redistribuição
+  de software. A disponibilização pública não equivale por si só a
+  uma licença de software livre.
+- As licenças específicas existentes, inclusive a PolyForm Noncommercial
+  License 1.0.0 do experimento ETLR-MO-02, permanecem inalteradas.
+- Não concede direitos exclusivos sobre hipóteses, ideias, métodos,
+  fatos ou princípios matemáticos descritos nas obras.
+- Não restringe exceções e limitações legais aplicáveis, como o direito
+  de citação, nem revoga direitos anteriormente concedidos sob licenças
+  válidas. Outros usos que dependam de autorização poderão ser
+  negociados diretamente com a titular dos direitos.
 
-This notice incorporates the Creative Commons license by reference. The
-official legal code at the URL above governs all licensed uses.
+ATRIBUIÇÃO / ATTRIBUTION
+
+Ravena Bazzotti Minussi. Indicar o título, a versão ou edição, o ano,
+a fonte ou DOI quando disponível, e a licença CC BY-NC-ND 4.0.
+
+ENGLISH SUMMARY
+
+The original authorial texts and figures of the public ETLR and AETLR
+publications, including books, articles, preprints and historical
+editions, are licensed under CC BY-NC-ND 4.0 to the extent that the
+author holds the necessary rights. Third-party material, trademarks,
+private material, audit documentation, raw experimental data and
+software are not automatically covered. Existing component-specific
+licenses and previously granted rights remain unaffected. The license
+does not confer exclusive rights over ideas, facts, methods or
+mathematical principles, and does not restrict statutory exceptions.
+
+This notice incorporates the Creative Commons license by reference.
+The official legal code at the URL above governs all licensed uses.
+
+Este aviso incorpora por referência a licença Creative Commons acima.
+Para condições, exceções e limites completos, consulte o texto jurídico
+oficial.

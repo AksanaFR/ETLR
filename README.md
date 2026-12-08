@@ -2,6 +2,8 @@
 
 **Ravena Bazzotti Minussi** · Pesquisadora independente
 
+[![Licença de conteúdo CC BY-NC-ND 4.0](https://img.shields.io/badge/Conte%C3%BAdo-CC%20BY--NC--ND%204.0-lightgrey)](LICENSE)
+
 [ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
 
 | **ETLR — Espaço · Tempo · Ligação · Relação** | **AETLR — Álgebra Espaço–Tempo Lógico Relacional** |
@@ -227,13 +229,31 @@ Idealizadora e autora da ETLR, dedica-se à investigação das possíveis condi�
 
 [Identificação acadêmica — ORCID](https://orcid.org/0009-0002-5522-6982)
 
-## 13. Licenciamento
+## 13. Licenciamento — ETLR e AETLR
 
-A disponibilização pública da obra observa as condições de licenciamento estabelecidas para suas respectivas edições.
+**© 2026 Ravena Bazzotti Minussi.**
 
-A licença da obra filosófica, as licenças dos componentes computacionais e as licenças dos recursos tipográficos possuem alcances próprios e devem ser consideradas separadamente.
+Os textos autorais e as figuras originais das publicações públicas de ambas as linhas de investigação — ETLR e AETLR — são disponibilizados sob **Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0)**, na medida em que a autora detenha os direitos necessários.
 
-Consultar os registros de publicação e os créditos presentes no repositório.
+| Material | Regime de licenciamento |
+|---|---|
+| ETLR — volumes, livros, artigos e figuras originais | CC BY-NC-ND 4.0 |
+| AETLR — preprints, artigos, ensaios e figuras originais | CC BY-NC-ND 4.0 |
+| Textos autorais de documentação científica pública | CC BY-NC-ND 4.0, observado o escopo do aviso |
+| Software, scripts, verificadores e implementações | Licenças específicas; não abrangidos automaticamente pela licença de conteúdo |
+| ETLR-MO-02 | PolyForm Noncommercial License 1.0.0, conforme sua licença própria |
+| Dados brutos, auditorias, materiais privados e conteúdos de terceiros | Não abrangidos automaticamente pela licença de conteúdo |
+
+A licença de conteúdo permite a redistribuição não comercial das obras licenciadas, com atribuição adequada, sem distribuição de versões derivadas. Permanecem preservados os direitos de citação e as demais exceções legais aplicáveis. Hipóteses, ideias, métodos e princípios matemáticos não recebem exclusividade por meio dessa licença.
+
+O pacote de reprodução científica SAT-01.3-CLOSE permanece público para conferência dos resultados. A licença de conteúdo não constitui licença de software, e a publicação do pacote não altera as condições específicas de seus componentes nem disponibiliza arquiteturas tecnológicas privadas.
+
+- [Aviso de licença do repositório](LICENSE)
+- [Texto jurídico oficial CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode)
+- [Resumo oficial em português](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br)
+- [Licença específica do experimento ETLR-MO-02](experiments/ETLR-MO-02/LICENSE)
+
+As condições específicas e os direitos validamente concedidos nas edições anteriores são preservados. Para usos adicionais que dependam de autorização, consultar a titular dos direitos.
 
 ---
 
@@ -256,6 +276,8 @@ The program remains open to academic dialogue, critical examination, comparative
 **Author:** Ravena Bazzotti Minussi
 
 **Publication language:** Brazilian Portuguese
+
+**Content license (ETLR and AETLR):** [CC BY-NC-ND 4.0](LICENSE). Software, third-party materials and other excluded resources are governed by their own terms.
 
 **DOI:** https://doi.org/10.5281/zenodo.24891577
 
