@@ -1,13 +1,42 @@
-# ETLR — Espaço · Tempo · Ligação · Relação
+# ETLR e AETLR — Linhas de investigação relacional
+
+**Ravena Bazzotti Minussi** · Pesquisadora independente
+
+[ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
+
+| **ETLR — Espaço · Tempo · Ligação · Relação** | **AETLR — Álgebra Espaço–Tempo Lógico Relacional** |
+|---|---|
+| Fundamentação filosófica e ontológica | Fundamentação lógico-matemática e generativa |
+| Volume Pétreo I · 288 páginas | Preprint v7 |
+| [Ler a obra](https://aksanafr.github.io/ETLR/volume-petreo-i/ETLR-Volume-Petreo-I.html) · [Zenodo](https://doi.org/10.5281/zenodo.24891577) | [Página científica própria](https://aksanafr.github.io/ETLR/aetlr/) · [Zenodo](https://doi.org/10.5281/zenodo.24977314) |
+
+## AETLR — Álgebra Espaço–Tempo Lógico Relacional
+
+[![DOI AETLR v7](https://zenodo.org/badge/DOI/10.5281/zenodo.24977314.svg)](https://doi.org/10.5281/zenodo.24977314)
+
+**Uma investigação da gênese constitutiva da matemática a partir da totalidade espaço–indivíduo**
+
+Ravena Bazzotti Minussi · Preprint de fundamentos · Versão v7 · Dezembro de 2026
+
+A AETLR investiga a constituição e a transformação das organizações mediante relações, articulando álgebra, cálculo diferencial e integral, geometria, lógica e combinatória. Apresenta testemunhas de fechamento constitutivo K₄ e K₁₀, a composição Tetriz, a preservação genealógica e a emergência de diferenciação espacial mediante composição oscilatória.
+
+A investigação distingue resultados matemáticos, interpretação ontológica e hipóteses de correspondência física. A amplificação da inteligência constitui um horizonte prospectivo, não uma tecnologia validada pelo preprint.
+
+- [Acessar a publicação oficial v7](https://doi.org/10.5281/zenodo.24977314)
+- [Página científica da AETLR](https://aksanafr.github.io/ETLR/aetlr/)
+- [Histórico: artigo candidato v0.3 (PDF)](aetlr/AETLR-Artigo-Candidato-v0.3.pdf)
+
+**Como citar:** MINUSSI, Ravena Bazzotti. *Álgebra Espaço–Tempo Lógico Relacional: Uma investigação da gênese constitutiva da matemática a partir da totalidade espaço–indivíduo*. Versão v7. Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.24977314.
+
+A publicação apresenta os fundamentos e demonstrações centrais. Materiais computacionais complementares não são publicados nesta edição do repositório.
+
+---
+
+## ETLR — Espaço · Tempo · Ligação · Relação
 
 ### Programa independente e continuado de investigação em metafísica e ontologia relacional
 
-**Ravena Bazzotti Minussi**
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891577.svg)](https://doi.org/10.5281/zenodo.24891577)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--5522--6982-A6CE39)](https://orcid.org/0009-0002-5522-6982)
-
----
+[![DOI ETLR](https://zenodo.org/badge/DOI/10.5281/zenodo.24891577.svg)](https://doi.org/10.5281/zenodo.24891577)
 
 *O Universo é nossa referência primordial. A relacionalidade é nossa questão. A continuidade é nossa jornada.*
 
@@ -60,14 +89,6 @@ A publicação inclui prólogo, epílogo, pós-epílogo, modelos conceituais, re
 - [PDF integral — edição digital escura](https://aksanafr.github.io/ETLR/volume-petreo-i/ETLR-Volume-Petreo-I.pdf)
 - [Publicação acadêmica no Zenodo](https://doi.org/10.5281/zenodo.24891577)
 - [Preservação documental no Internet Archive](https://archive.org/details/etlr-volume-petreo-i)
-
-### AETLR — Artigo científico candidato v0.3
-
-**Quem veio primeiro? A Física ou a Filosofia? Uma demonstração lógico-relacional de como a própria lógica ontológica descreve a mesma realidade física.**
-
-Ravena Bazzotti Minussi · 7 de dezembro de 2026 · 9 páginas · 6 equações numeradas.
-
-[Abrir o PDF científico](aetlr/AETLR-Artigo-Candidato-v0.3.pdf) · [Referência no portal](https://aksanafr.github.io/ETLR/#aetlr)
 
 ## 4. A jornada investigativa
 
