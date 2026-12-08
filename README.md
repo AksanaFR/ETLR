@@ -28,7 +28,11 @@ A investigação distingue resultados matemáticos, interpretação ontológica 
 
 **Como citar:** MINUSSI, Ravena Bazzotti. *Álgebra Espaço–Tempo Lógico Relacional: Uma investigação da gênese constitutiva da matemática a partir da totalidade espaço–indivíduo*. Versão v7. Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.24977314.
 
-A publicação apresenta os fundamentos e demonstrações centrais. Materiais computacionais complementares não são publicados nesta edição do repositório.
+### Reprodução científica — SAT-01.3-CLOSE (R01)
+
+[Pacote científico versionado](https://github.com/AksanaFR/ETLR/tree/f7bdaac7a49c293f2840dc573d2fd62b55e3b9b2/aetlr/reproducibilidade) · [Laudo original](https://github.com/AksanaFR/ETLR/tree/f7bdaac7a49c293f2840dc573d2fd62b55e3b9b2/aetlr/reproducibilidade/AETLR-SAT-01.3-CLOSE/Laudo-constitutivo.md)
+
+Para reproduzir os quatro registros R01, execute `node reproduzir.cjs` na raiz do pacote. O adaptador público foi testado com Node.js 22.16.0, preserva os scripts históricos e limita a auditoria à fonte combinatória distribuída. Foram confirmadas dez avaliações constitutivas, dezesseis planos mínimos e a identidade SHA-256 dos quatro registros. A auditoria dos outros 82 arquivos históricos não integra o pacote; motores e arquiteturas tecnológicas privadas não são publicados.
 
 ---
 
