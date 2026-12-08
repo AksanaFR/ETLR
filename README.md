@@ -36,6 +36,12 @@ A investigação distingue resultados matemáticos, interpretação ontológica 
 
 Para reproduzir os quatro registros R01, execute `node reproduzir.cjs` na raiz do pacote. O adaptador público foi testado com Node.js 22.16.0, preserva os scripts históricos e limita a auditoria à fonte combinatória distribuída. Foram confirmadas dez avaliações constitutivas, dezesseis planos mínimos e a identidade SHA-256 dos quatro registros. A auditoria dos outros 82 arquivos históricos não integra o pacote; motores e arquiteturas tecnológicas privadas não são publicados.
 
+### Reprodução complementar — AETLR-K10-VERIFY-01
+
+[Pacote K10 versionado](https://github.com/AksanaFR/ETLR/tree/2884a69fcbb17b289f4e3a6f3ba428de06644e2b/aetlr/reproducibilidade/AETLR-K10-VERIFY-01) · [Resultado JSON](https://github.com/AksanaFR/ETLR/blob/2884a69fcbb17b289f4e3a6f3ba428de06644e2b/aetlr/reproducibilidade/AETLR-K10-VERIFY-01/Resultado.json)
+
+Verificação computacional posterior do Teorema 9.2 do preprint v7, sem alterar a SAT-01.3-CLOSE. Confirma nove emparelhamentos perfeitos, 45 parcerias, 45 contextos, 90 incidências, cobertura exclusiva das nove referências por indivíduo, cardinalidade mínima dez e a tabela progressiva para 1–10 participantes. Cinco controles negativos foram rejeitados. Duas execuções em Node.js 22.16.0 produziram saídas idênticas. Execute `node verificar.cjs` na raiz do pacote. Não demonstra emergência dinâmica ou constituição Tetriz de K10.
+
 ---
 
 ## ETLR — Espaço · Tempo · Ligação · Relação
