@@ -6,6 +6,29 @@
 
 [ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
 
+## Chegou pelo artigo científico da AETLR?
+
+Se você chegou a este repositório pela URL indicada no preprint **Álgebra Espaço–Tempo Lógico Relacional (AETLR), versão v7**, este é o ponto de entrada para consultar os materiais científicos públicos, os códigos de verificação, os dados e as instruções de reprodução.
+
+**[Acessar a pasta AETLR](aetlr/) · [Experimentos e códigos públicos](aetlr/reproducibilidade/) · [Artigo v7 no Zenodo](https://doi.org/10.5281/zenodo.24977314)**
+
+| Material para reprodução | Acesso à versão científica permanente | Execução |
+|---|---|---|
+| K₄ — SAT-01.3-CLOSE (R01): fechamento constitutivo, Tetriz, intervenções e reconstruções | [Código, dados e instruções](https://github.com/AksanaFR/ETLR/tree/f7bdaac7a49c293f2840dc573d2fd62b55e3b9b2/aetlr/reproducibilidade) | `node reproduzir.cjs` |
+| K₁₀ — AETLR-K10-VERIFY-01: fechamento combinatório e controles negativos | [Código, resultados e instruções](https://github.com/AksanaFR/ETLR/tree/2884a69fcbb17b289f4e3a6f3ba428de06644e2b/aetlr/reproducibilidade/AETLR-K10-VERIFY-01) | `node verificar.cjs` |
+
+Execute cada comando na raiz do respectivo pacote, seguindo seu README. A SAT-01.3-CLOSE preserva os registros experimentais originais; o verificador K₁₀ é uma verificação complementar posterior ao preprint. O material público é delimitado aos resultados disponibilizados para reprodução científica, não à totalidade do ambiente de investigação ou de suas implementações tecnológicas.
+
+### Relação entre ETLR e AETLR
+
+A **ETLR** constitui a base teórica, filosófica e ontológica da investigação relacional, consolidada no [Volume Pétreo I](https://doi.org/10.5281/zenodo.24891577). Investiga os fundamentos relacionais da existência mediante as perspectivas do Universo, do espaço, do indivíduo e da temporalidade.
+
+A **AETLR** desenvolve a investigação lógico-matemática e generativa desses fundamentos, articulando álgebra, geometria, cálculo, lógica e combinatória. As duas linhas possuem publicações e identidades científicas próprias, embora compartilhem a mesma fundamentação investigativa. A base teórica da ETLR oferece o contexto conceitual; a verificação dos resultados formais da AETLR pode ser realizada diretamente a partir do artigo e dos pacotes públicos acima.
+
+**For readers arriving from the AETLR preprint:** [public code and reproducibility materials](aetlr/reproducibilidade/). ETLR provides the theoretical, philosophical and ontological foundation; AETLR develops its logical-mathematical and generative investigation.
+
+---
+
 | **ETLR — Espaço · Tempo · Ligação · Relação** | **AETLR — Álgebra Espaço–Tempo Lógico Relacional** |
 |---|---|
 | Fundamentação filosófica e ontológica | Fundamentação lógico-matemática e generativa |
