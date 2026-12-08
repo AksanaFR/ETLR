@@ -1,0 +1,29 @@
+{
+  "A": "existencia_formal_demonstrada_na_classe_candidata",
+  "B": "emergencia_dinamica_nao_demonstrada",
+  "C": "exercicio_funcional_nao_avaliado",
+  "classe": {
+    "individuos": 4,
+    "referenciasPorIndividuo": 9,
+    "referenciasPorParceria": 3,
+    "uso": "unico_por_referencia_no_mesmo_estado",
+    "integracao": "conectividade_do_grafo_de_individuos",
+    "compatibilidade": "incidencia_combinatoria_sem_obstrucao_adicional"
+  },
+  "indiceCandidato": {
+    "cobertura": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "parcerias": 6,
+    "contextos": 18,
+    "incidencias": 36,
+    "componentes": 1,
+    "simultanea": true,
+    "reciproca": true,
+    "genealogiaPreservada": true
+  },
+  "correcaoTres": "Duas parcerias de tres referencias no mesmo estado cobrem no maximo seis referencias distintas, mesmo com uso nao exclusivo."
+}

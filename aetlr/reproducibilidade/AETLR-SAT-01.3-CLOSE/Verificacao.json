@@ -1,0 +1,17 @@
+{
+  "verificacao": "aprovada",
+  "I1": "I1/K4/CLOSE-01",
+  "classe": "testemunha_combinatoria_K4",
+  "individuosI0": 4,
+  "referenciasDirecionais": 12,
+  "referenciasDerivadas": 36,
+  "contextosE1": 18,
+  "incidencias": 36,
+  "casosVerificados": 10,
+  "planosMinimosReconstrutivosConferidos": 16,
+  "arquivosPreservados": 83,
+  "simulacoesAdicionais": 0,
+  "A": "realizavel_formalmente",
+  "B": "indeterminado",
+  "C": "nao_avaliado"
+}
