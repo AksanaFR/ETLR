@@ -1,10 +1,18 @@
-# ETLR e AETLR — Linhas de investigação relacional
+# ETLR, AETLR e AETLR-T² — Linhas de investigação relacional
 
 **Ravena Bazzotti Minussi** · Pesquisadora independente
 
 [![Licença de conteúdo CC BY-NC-ND 4.0](https://img.shields.io/badge/Conte%C3%BAdo-CC%20BY--NC--ND%204.0-lightgrey)](LICENSE)
 
 [ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
+
+## AETLR-T² — Transformer de Segunda Ordem Relacional
+
+**[Manuscrito e materiais de reprodução no Zenodo](https://zenodo.org/records/24991413) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Instruções de reprodução](aetlr-t2/)**
+
+DOI informado: [10.5281/zenodo.24991413](https://doi.org/10.5281/zenodo.24991413). Consolidação v0.3, com TINY-01 como primeira dimensão experimental (Transformer autorregressivo controlado, 5.120 parâmetros originais e 513 parâmetros adicionais compartilhados). Os registros apresentam 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem contexto. Trata-se de viabilidade em tarefas sintéticas, não validação em conversação livre. Consulte os limites, a reconciliação experimental e as licenças específicas no diretório [aetlr-t2](aetlr-t2/). Colaboração instrumental: ChatGPT (OpenAI).
+
+**English:** Relational Second-Order Transformer (AETLR-T²) — compressed contextual memory and internal addressing; first controlled autoregressive prototype TINY-01. [Publication and reproduction materials](https://zenodo.org/records/24991413).
 
 ## Chegou pelo artigo científico da AETLR?
 

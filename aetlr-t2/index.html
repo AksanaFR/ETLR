@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AETLR-T² — Transformer de Segunda Ordem Relacional · Ravena Bazzotti Minussi</title>
+<link rel="canonical" href="https://aksanafr.github.io/ETLR/aetlr-t2/">
+<meta name="description" content="AETLR-T²: arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional. Primeira dimensão experimental TINY-01.">
+<style>body{margin:0;background:#f7f5f0;color:#202d35;font:18px/1.65 system-ui,sans-serif}main,header,footer{max-width:980px;margin:auto;padding:32px 24px}header{padding-top:48px}h1{font:600 clamp(2rem,5vw,3.4rem)/1.15 Georgia,serif;margin:12px 0}h2{font:600 1.65rem Georgia,serif;margin-top:32px}a{color:#185b77;text-underline-offset:3px}a:focus-visible{outline:3px solid #be6c21;outline-offset:4px}.label{color:#724621;font-weight:650;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}.notice{border-left:4px solid #ad692c;background:#fff;padding:16px 22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.card{padding:22px;background:#fff;border:1px solid #ddd8ce;border-radius:8px}.button{display:inline-block;background:#20566c;color:white;padding:10px 18px;border-radius:5px;margin:6px 10px 6px 0}nav a{margin-right:18px}code{overflow-wrap:anywhere;font-size:.82em}footer{border-top:1px solid #ddd8ce;font-size:.9rem}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px}</style><style id="etlr-reading-style">
+@media screen {
+html { --reading-size:19px; font-size:var(--reading-size); scroll-behavior:auto; }
+:root{--read-bg:#232527;--read-surface:#2b2e30;--read-ink:#d6d3cc;--read-muted:#c4c1ba;--read-link:#cad4d9;--read-line:#737b80;--read-focus:#c2d2dc;color-scheme:dark;}
+:root[data-reading-theme="light"]{--read-bg:#dedbd3;--read-surface:#d2cfc7;--read-ink:#26282a;--read-muted:#36393b;--read-link:#203e50;--read-line:#64696b;--read-focus:#294b60;color-scheme:light;}
+:root[data-reading-theme="contrast"]{--read-bg:#111111;--read-surface:#191919;--read-ink:#f0ede6;--read-muted:#e0ddd6;--read-link:#d0e2ed;--read-line:#a5adb0;--read-focus:#dfebf2;color-scheme:dark;}
+
+:root { --ink:var(--read-ink);--green:var(--read-link);--line:var(--read-line);--paper:var(--read-bg);--wash:var(--read-bg); }
+body { background:var(--read-bg)!important;color:var(--read-ink)!important;font-size:1rem!important;line-height:1.8!important; }
+main,header,footer { background:var(--read-bg)!important;color:var(--read-ink)!important; }
+header,footer,nav,.meta,.label { font-size:1rem!important;line-height:1.75!important; }
+.meta,.label { color:var(--read-muted)!important;letter-spacing:.03em!important; }
+h1,h2,h3,h4,h5,h6,strong,summary { color:var(--read-ink)!important; }
+h1 { line-height:1.35!important;letter-spacing:normal!important; }
+h2,h3,h4 { line-height:1.5!important; }
+nav,.card,.notice,pre,code,p.formula,th,tr:nth-child(even) { background:var(--read-surface)!important;color:var(--read-ink)!important;border-color:var(--read-line)!important; }
+td,th,table,.scroll,blockquote,footer { border-color:var(--read-line)!important; }
+table { font-size:1rem!important;line-height:1.75!important; }
+td,th { color:var(--read-ink)!important; }
+a,header a,footer a,details summary::marker { color:var(--read-link)!important; }
+a { text-decoration:underline;text-underline-offset:.2em; }
+.button { background:var(--read-surface)!important;color:var(--read-link)!important;border:1px solid var(--read-line);padding:12px 18px!important; }
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible { outline:3px solid var(--read-focus)!important;outline-offset:4px!important; }
+a[id]:target+h3,h2:target,h3:target { background:var(--read-surface)!important;outline:1px solid var(--read-line); }
+.skip { background:var(--read-surface)!important;color:var(--read-link)!important; }
+.reading-controls { box-sizing:border-box;max-width:1040px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;color:var(--read-ink);background:var(--read-bg);border-bottom:1px solid var(--read-line);font:1rem/1.6 system-ui,sans-serif; }
+.reading-controls label { display:flex;align-items:center;flex-wrap:wrap;gap:8px; }
+.reading-controls select { box-sizing:border-box;min-height:44px;max-width:100%;font:inherit;padding:6px 10px;border:1px solid var(--read-line);border-radius:4px;background:var(--read-surface);color:var(--read-ink); }
+.reading-controls .reading-hint { flex-basis:100%;margin:0;color:var(--read-muted);font-size:.9rem; }
+}
+@media print { .reading-controls {display:none!important;} }
+</style><script id="etlr-reading-script">
+(function(){
+  var root=document.documentElement;
+  function validTheme(v){return ['dark','light','contrast'].indexOf(v)>=0;}
+  function validSize(v){return ['19px','22px','25px'].indexOf(v)>=0;}
+  try {
+    var theme=localStorage.getItem('etlr-reading-theme');
+    var size=localStorage.getItem('etlr-reading-size');
+    if(validTheme(theme)) root.setAttribute('data-reading-theme',theme);
+    if(validSize(size)) root.style.setProperty('--reading-size',size);
+  }catch(e){}
+  document.addEventListener('DOMContentLoaded',function(){
+    var themes=document.getElementById('reading-theme');
+    var sizes=document.getElementById('reading-size');
+    themes.value=root.getAttribute('data-reading-theme')||'dark';
+    sizes.value=root.style.getPropertyValue('--reading-size')||'19px';
+    themes.addEventListener('change',function(){
+      if(!validTheme(themes.value))return;
+      root.setAttribute('data-reading-theme',themes.value);
+      try{localStorage.setItem('etlr-reading-theme',themes.value);}catch(e){}
+    });
+    sizes.addEventListener('change',function(){
+      if(!validSize(sizes.value))return;
+      root.style.setProperty('--reading-size',sizes.value);
+      try{localStorage.setItem('etlr-reading-size',sizes.value);}catch(e){}
+    });
+  });
+})();
+</script>
+<style>main{padding-top:2rem}h1{font-size:clamp(2rem,5vw,3rem)}.subtitle{font:1.35rem/1.5 Georgia,serif}.doi{overflow-wrap:anywhere}.card h2{margin-top:0}.navline{margin-bottom:2rem}.actions{display:flex;flex-wrap:wrap;gap:.5rem}.actions a{margin:0}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}</style>
+</head><body><div class="reading-controls" role="region" aria-label="Opções de leitura">
+<label for="reading-theme">Aparência <select id="reading-theme"><option value="dark">Escuro suave</option><option value="light">Claro suave</option><option value="contrast">Alto contraste</option></select></label>
+<label for="reading-size">Texto <select id="reading-size"><option value="19px">Confortável</option><option value="22px">Maior</option><option value="25px">Muito maior</option></select></label>
+<p class="reading-hint">Escolha a aparência e o tamanho mais confortáveis. Sua escolha é mantida neste navegador.</p>
+</div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<main id="conteudo" tabindex="-1">
+<nav class="navline" aria-label="Linhas de investigação"><a href="../">Portal</a><a href="../#etlr">ETLR</a><a href="../aetlr/">AETLR</a><a href="./" aria-current="page">AETLR-T²</a></nav>
+<p class="label">Arquitetura computacional · Preprint</p>
+<h1>Transformer de Segunda Ordem Relacional — AETLR-T²</h1>
+<p class="subtitle">Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer</p>
+<p><strong>Ravena Bazzotti Minussi</strong> · Pesquisadora independente · <a href="https://orcid.org/0009-0002-5522-6982">ORCID</a></p>
+<p>Colaboração instrumental: ChatGPT (OpenAI). Consolidação v0.3 · Dezembro de 2026.</p>
+<p class="actions"><a class="button" href="https://zenodo.org/records/24991413">Acessar manuscrito e pacote no Zenodo</a><a class="button" href="https://github.com/AksanaFR/ETLR/tree/main/aetlr-t2">Instruções de reprodução no GitHub</a></p><p class="doi">DOI informado para a publicação: <a href="https://doi.org/10.5281/zenodo.24991413">10.5281/zenodo.24991413</a></p>
+<h2>Objeto científico</h2><p>A proposta investiga uma memória contextual persistente, comprimida por relações e mobilizada pelas representações internas do Transformer, preservando os pesos originais. T¹ realiza o cálculo paramétrico, T² constitui a pré-memória e Conhecimento articula a memória pertinente com a resolução atual. O protótipo implementa uma síntese relacional e um adaptador, não um segundo Transformer completo.</p>
+<div class="grid"><section class="card"><h2>Constituição</h2><p class="formula">S<sub>C</sub> = Σ ℓ<sub>i</sub>u<sub>i</sub><br>M<sub>C</sub> = Bᵀ S<sub>C</sub> / N</p><p>Acumuladores e projeção derivada dos pesos congelados.</p></section><section class="card"><h2>Endereçamento</h2><p class="formula">s<sub>j</sub> = q<sub>x</sub>ᵀ a<sub>j</sub></p><p>Comparação das referências contextuais mediante projeções internas.</p></section><section class="card"><h2>Integração</h2><p class="formula">O = softmax(Q[K<sub>M</sub>;K]ᵀ / √d<sub>k</sub> + A)[V<sub>M</sub>;V]</p><p>Chaves e valores da memória participam da atenção causal; A representa a máscara aditiva.</p></section></div>
+<h2>Primeira dimensão experimental — TINY-01</h2><p>Transformer autorregressivo controlado: 5.120 parâmetros primordiais, 513 parâmetros compartilhados de integração, três sementes e 3.072 episódios. As métricas seguintes constam dos registros experimentais da consolidação.</p>
+<table style="width:100%;border-collapse:collapse;text-align:left"><thead><tr><th scope="col">Condição</th><th scope="col">Precisão</th></tr></thead><tbody><tr><td>Contexto integral</td><td>99,12%</td></tr><tr><td>Contexto retirado</td><td>49,09%</td></tr><tr><td>Pré-memória relacional</td><td>98,70% (3.032/3.072)</td></tr></tbody></table>
+<p>Recuperação de aproximadamente 99,15% do desempenho perdido. Os quatro bytes correspondem apenas aos acumuladores experimentais, sem endereçamento, metadados e adaptador compartilhado.</p>
+<h2>Estatuto científico e limites</h2><p class="notice">Preprint e testemunha de viabilidade em tarefas sintéticas controladas. Não demonstra conversação livre, superioridade sobre métodos antecedentes nem vantagem exclusiva da projeção paramétrica. A síntese acumulativa não distingue necessariamente genealogias diferentes. GEN-01, QWEN e LOCAL são investigações futuras.</p>
+<h2>Reprodução</h2><p>Baixe os materiais no <a href="https://zenodo.org/records/24991413">registro Zenodo indicado pela autora</a>. O <a href="https://github.com/AksanaFR/ETLR/tree/main/aetlr-t2">README do diretório</a> descreve a estrutura dos pacotes, a auditoria e os comandos. A reconciliação v0.3 registra a reconstrução de uma dependência da INT-01, reexecução e exclusão de métricas secundárias sem protocolo recuperado.</p>
+<h2>Licenciamento</h2><p>Consulte as condições específicas do depósito e o aviso <a href="https://github.com/AksanaFR/ETLR/blob/main/aetlr-t2/LICENCIAMENTO.md">LICENCIAMENTO.md</a>. As licenças das obras ETLR e AETLR anteriores não são alteradas.</p>
+<h2>Como citar</h2><p>MINUSSI, Ravena Bazzotti. <em>Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer.</em> v0.3. Zenodo, 2026. <a href="https://doi.org/10.5281/zenodo.24991413">DOI: 10.5281/zenodo.24991413</a>.</p>
+<p><strong>Ad Continuum.</strong></p></main><footer><a href="../">Portal de publicações</a> · <a href="https://github.com/AksanaFR/ETLR">GitHub</a></footer></body></html>
