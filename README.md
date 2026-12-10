@@ -8,11 +8,17 @@
 
 ## AETLR-T² — Transformer de Segunda Ordem Relacional
 
-**[Manuscrito e materiais de reprodução no Zenodo](https://zenodo.org/records/24991413) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Instruções de reprodução](aetlr-t2/)**
+**[Artigo consolidado v0.7 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Instruções de reprodução](aetlr-t2/)**
 
-DOI informado: [10.5281/zenodo.24991413](https://doi.org/10.5281/zenodo.24991413). Consolidação v0.3, com TINY-01 como primeira dimensão experimental (Transformer autorregressivo controlado, 5.120 parâmetros originais e 513 parâmetros adicionais compartilhados). Os registros apresentam 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem contexto. Trata-se de viabilidade em tarefas sintéticas, não validação em conversação livre. Consulte os limites, a reconciliação experimental e as licenças específicas no diretório [aetlr-t2](aetlr-t2/). Colaboração instrumental: ChatGPT (OpenAI).
+Ravena Bazzotti Minussi · Preprint · 10 de dezembro de 2026 · 27 páginas · Colaboração instrumental: ChatGPT (OpenAI).
 
-**English:** Relational Second-Order Transformer (AETLR-T²) — compressed contextual memory and internal addressing; first controlled autoregressive prototype TINY-01. [Publication and reproduction materials](https://zenodo.org/records/24991413).
+O artigo consolidado reúne fundamentação matemática, arquitetura, encoder, TINY-01, GEN-01/02, QWEN-01, ARE, RETOMADA e Escopo III (feedback). TINY-01 atingiu 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem contexto (3.072 episódios). Os controles com informação equivalente igualaram resultados centrais. Não há demonstração de superioridade geral, aquisição semântica autônoma ou economia de tokens em conversas reais.
+
+**Versão anterior:** [manuscrito v0.3 e materiais de reprodução no Zenodo](https://zenodo.org/records/24991413) — DOI informado para a v0.3: [10.5281/zenodo.24991413](https://doi.org/10.5281/zenodo.24991413). Não se atribui esse DOI à v0.7 sem confirmação do novo depósito.
+
+**Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.7, 10 dez. 2026. 27 p.
+
+**English:** Relational Second-Order Transformer (AETLR-T²) — consolidated preprint v0.7, including compressed contextual memory, parametric addressing, relational continuity and feedback experiments. [Read the full article (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf).
 
 ## Chegou pelo artigo científico da AETLR?
 

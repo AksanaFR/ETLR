@@ -1,5 +1,11 @@
 # Alterações da distribuição pública ETLR
 
+## AETLR-T² — Artigo consolidado v0.7 · 10 de dezembro de 2026
+
+- Artigo completo de 27 páginas em `aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf`, preservado sem edição. SHA-256: `547ef74d3908230cd1cc8cb96070016d14d429c05dcbce44181b1ca362dfcd37`.
+- Atualiza o portal, a página científica, os READMEs, o sitemap e as entradas pertinentes do manifesto. A referência Zenodo da v0.3 permanece histórica; nenhum DOI novo é atribuído.
+- Preserva ETLR, AETLR, licenças e versões anteriores; não distribui códigos ou dados privados.
+
 ## AETLR — Artigo candidato v0.3 · 7 de dezembro de 2026
 
 Adiciona o PDF científico de nove páginas em `aetlr/AETLR-Artigo-Candidato-v0.3.pdf`, com equações numeradas. Inclui o acesso ao artigo na página inicial e no README, ao lado do Volume Pétreo I.
