@@ -2,21 +2,23 @@
 
 **Ravena Bazzotti Minussi** · colaboração instrumental: ChatGPT (OpenAI).
 
-[Artigo consolidado v0.7 (PDF)](AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [Versão anterior v0.3 no Zenodo](https://zenodo.org/records/24991413) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [ORCID](https://orcid.org/0009-0002-5522-6982)
+[Artigo consolidado v0.9.1 (PDF)](AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [v0.9 no Zenodo](https://doi.org/10.5281/zenodo.25132602) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [ORCID](https://orcid.org/0009-0002-5522-6982)
 
-## Artigo consolidado v0.7
+## Artigo consolidado v0.9.1
 
-**10 de dezembro de 2026 · 27 páginas · Preprint não revisado por pares.**
+**12 de dezembro de 2026 · 34 páginas · Preprint não revisado por pares.**
 
-O artigo consolidado reúne fundamentação matemática, arquitetura, encoder, TINY-01, GEN-01/02, QWEN-01, ARE, RETOMADA e Escopo III (feedback). TINY-01 atingiu 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem contexto (3.072 episódios). Os controles com informação equivalente igualaram resultados centrais. Não há demonstração de superioridade geral, aquisição semântica autônoma ou economia de tokens em conversas reais.
+A v0.9.1 retifica condições da fundamentação matemática sem alterar o motor, os protocolos ou os resultados: domínio binário completo e uniforme na equação 42; distinção entre invariância exterior e endereçamento por cosseno; e vigência de conclusões com uma ou mais cadeias de suporte independentes. Os ensaios sustentam continuidade relacional em domínios controlados, sem demonstrar autonomia, melhoria geral em conversas ou economia global de tokens.
 
-**Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.7, 10 dez. 2026. 27 p.
+**Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.9.1, 12 dez. 2026. 34 p. O DOI da v0.9 não identifica esta retificação.
 
-SHA-256 do PDF: `547ef74d3908230cd1cc8cb96070016d14d429c05dcbce44181b1ca362dfcd37`.
+SHA-256 do PDF: `90d3ebdccf00d2a344029dc14ee0d89cb35d267fbe2e07b9292d31bae5eee697`.
+
+**Histórico:** [PDF v0.7](AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [v0.9 no Zenodo](https://doi.org/10.5281/zenodo.25132602).
 
 ## Materiais científicos — versão anterior v0.3
 
-O depósito Zenodo indicado pela autora é a referência para baixar o manuscrito consolidado v0.3, o LaTeX, o pacote de reprodução e a auditoria. Este diretório disponibiliza o artigo v0.7 e indexa os materiais de reprodução da v0.3; não espelha os pacotes experimentais privados. A disponibilidade e identidade dos arquivos do depósito não puderam ser conferidas nesta sessão; confirme-as no registro.
+O depósito Zenodo indicado pela autora é a referência para baixar o manuscrito consolidado v0.3, o LaTeX, o pacote de reprodução e a auditoria. Este diretório disponibiliza o PDF v0.9.1, preserva o PDF v0.7 e indica os materiais históricos da v0.3. Não espelha pacotes experimentais privados. Consulte o registro de cada versão para conferir os arquivos e as permissões correspondentes.
 
 A cópia local do pacote v0.3 teve as 25 entradas de seu manifesto verificadas. O SHA-256 dessa cópia (não necessariamente o do arquivo publicado no Zenodo) é `838f8172ce54fcbae5e271b5a2c0b403fff8099fd6cc78437b5071b1c947593d`. O PDF interno e um PDF avulso local divergiram; use o manuscrito efetivamente depositado, conferindo-o com o manifesto do pacote.
 
@@ -70,6 +72,6 @@ A aquisição linguística no Qwen congelado permanece insuficiente. Os experime
 
 ## Licenças e continuidade
 
-[Escopo das licenças](LICENCIAMENTO.md). As obras anteriores permanecem inalteradas. O artigo v0.7 relata GEN, QWEN, ARE, RETOMADA e FEEDBACK, além dos resultados negativos. O runtime local e a integração completa em linguagem natural não foram homologados. O DOI da v0.3 não é atribuído à v0.7.
+**Copyright © 2026 Ravena Bazzotti Minussi. Todos os direitos reservados / All rights reserved.** A v0.9.1 pode ser baixada para leitura e avaliação científica nos termos do [aviso de direitos](LICENCIAMENTO.md). Não inclui código do motor, dados brutos ou pesos. As obras e licenças anteriores permanecem inalteradas.
 
 *Ad Continuum.*

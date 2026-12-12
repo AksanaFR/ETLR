@@ -2,23 +2,25 @@
 
 **Ravena Bazzotti Minussi** · Pesquisadora independente
 
-[![Licença de conteúdo CC BY-NC-ND 4.0](https://img.shields.io/badge/Conte%C3%BAdo-CC%20BY--NC--ND%204.0-lightgrey)](LICENSE)
+[Direitos da AETLR-T² v0.9.1: All Rights Reserved](aetlr-t2/LICENCIAMENTO.md) · [Licenças das publicações anteriores e de materiais específicos](LICENSE)
 
 [ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
 
 ## AETLR-T² — Transformer de Segunda Ordem Relacional
 
-**[Artigo consolidado v0.7 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Instruções de reprodução](aetlr-t2/)**
+**[Artigo consolidado v0.9.1 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Documentação científica](aetlr-t2/)**
 
-Ravena Bazzotti Minussi · Preprint · 10 de dezembro de 2026 · 27 páginas · Colaboração instrumental: ChatGPT (OpenAI).
+Ravena Bazzotti Minussi · Preprint · 12 de dezembro de 2026 · 34 páginas · Colaboração instrumental: ChatGPT (OpenAI).
 
-O artigo consolidado reúne fundamentação matemática, arquitetura, encoder, TINY-01, GEN-01/02, QWEN-01, ARE, RETOMADA e Escopo III (feedback). TINY-01 atingiu 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem contexto (3.072 episódios). Os controles com informação equivalente igualaram resultados centrais. Não há demonstração de superioridade geral, aquisição semântica autônoma ou economia de tokens em conversas reais.
+A revisão v0.9.1 explicita as condições da equação 42, distingue a invariância do operador da recuperação por similaridade e esclarece a revogação quando há mais de uma cadeia de suporte. Preserva o motor e os resultados da v0.9.
 
-**Versão anterior:** [manuscrito v0.3 e materiais de reprodução no Zenodo](https://zenodo.org/records/24991413) — DOI informado para a v0.3: [10.5281/zenodo.24991413](https://doi.org/10.5281/zenodo.24991413). Não se atribui esse DOI à v0.7 sem confirmação do novo depósito.
+**Direitos da v0.9.1:** todos os direitos reservados. O PDF pode ser baixado para leitura e avaliação científica, conforme o [aviso de direitos](aetlr-t2/LICENCIAMENTO.md). Esta edição não concede licença aberta nem inclui o código de implementação do ETLR Lab, dados brutos ou pesos.
 
-**Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.7, 10 dez. 2026. 27 p.
+**Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.9.1, 12 dez. 2026. 34 p. A [v0.9 no Zenodo](https://doi.org/10.5281/zenodo.25132602) tem DOI próprio; esse DOI não identifica a retificação v0.9.1.
 
-**English:** Relational Second-Order Transformer (AETLR-T²) — consolidated preprint v0.7, including compressed contextual memory, parametric addressing, relational continuity and feedback experiments. [Read the full article (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf).
+**Histórico:** [PDF v0.7](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [v0.3 e materiais históricos no Zenodo](https://zenodo.org/records/24991413).
+
+**English:** [Read the corrected preprint v0.9.1 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Rights and permissions](aetlr-t2/LICENCIAMENTO.md).
 
 ## Chegou pelo artigo científico da AETLR?
 
@@ -272,7 +274,9 @@ Idealizadora e autora da ETLR, dedica-se à investigação das possíveis condi�
 
 [Identificação acadêmica — ORCID](https://orcid.org/0009-0002-5522-6982)
 
-## 13. Licenciamento — ETLR e AETLR
+## 13. Licenciamento — ETLR, AETLR e AETLR-T²
+
+A **AETLR-T² v0.9.1** segue o [aviso específico de todos os direitos reservados](aetlr-t2/LICENCIAMENTO.md), não a licença Creative Commons das edições abaixo. Licenças e permissões anteriormente concedidas permanecem válidas nos seus próprios termos.
 
 **© 2026 Ravena Bazzotti Minussi.**
 
@@ -320,7 +324,7 @@ The program remains open to academic dialogue, critical examination, comparative
 
 **Publication language:** Brazilian Portuguese
 
-**Content license (ETLR and AETLR):** [CC BY-NC-ND 4.0](LICENSE). Software, third-party materials and other excluded resources are governed by their own terms.
+**AETLR-T² v0.9.1:** [All rights reserved](aetlr-t2/LICENCIAMENTO.md). **Content license for prior ETLR and AETLR works:** [CC BY-NC-ND 4.0](LICENSE). Software, third-party materials and other excluded resources are governed by their own terms.
 
 **DOI:** https://doi.org/10.5281/zenodo.24891577
 
