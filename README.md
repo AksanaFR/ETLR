@@ -12,7 +12,18 @@
 
 Ravena Bazzotti Minussi · Preprint · 12 de dezembro de 2026 · 34 páginas · Colaboração instrumental: ChatGPT (OpenAI).
 
-A revisão v0.9.1 explicita as condições da equação 42, distingue a invariância do operador da recuperação por similaridade e esclarece a revogação quando há mais de uma cadeia de suporte. Preserva o motor e os resultados da v0.9.
+### Como a AETLR-T² funciona
+
+A AETLR-T² investiga como um Transformer pode preservar o que aprendeu sobre um contexto sem reprocessar toda a conversa nem alterar os pesos do modelo de base. T¹ é o Transformer que realiza a tarefa; T² constitui e organiza a pré-memória. O artigo chama de Conhecimento a articulação funcional entre a memória pertinente e a realização atual.
+
+- **Comprimir, endereçar e reinserir a memória na atenção:** A síntese agrega observações em quatro acumuladores; uma referência contextual explícita ajuda a selecionar o registro persistido. Um adaptador compartilhado de 513 parâmetros transforma a síntese em duas posições de chave e valor por camada. No Tiny de 5.120 parâmetros, a geração acertou 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem histórico, em 3.072 episódios. Os quatro bytes por contexto medem só o conteúdo comprimido, sem endereços, metadados ou adaptador.
+- **Compor, preservar e revisar relações:** GEN, ARE e RETOMADA testam como guardar uma relação com sua origem, seu escopo e sua vigência, recuperá-la após reiniciar e usá-la como premissa de outra composição. Isso permite mudar o próximo encaminhamento sem reler todo o histórico. Se falta evidência ou há conflito, a bancada pode deixar a decisão pendente. Controles convencionais com informação equivalente igualaram resultados centrais.
+- **Reabrir alternativas após feedback:** No Escopo III, rejeitar uma proposta reabre alternativas sem descartar o contexto que continua válido. Num cenário sintético com cache de 24 entradas, a política de retenção reduziu as recomposições em 75,3% frente à recência. A medida não é economia de tokens nem aceleração ponta a ponta.
+- **Aprender o que guardar pela pós-leitura:** O Escopo IV compara o que muda ao retirar ou combinar fontes. A dupla fita histórica separa o efeito imediato do efeito que só aparece mais tarde. Em retomadas estruturadas, a prioridade adquirida acertou 48/48, empatando com uma regra que já recebia as dependências corretas.
+- **Gerar a próxima investigação:** No ETLR Lab, uma relação resultante de um ciclo torna-se premissa do seguinte. No ensaio A/B, uma instância incorporou a evidência enviada pela outra e derivou a próxima pergunta. O roteiro fixou três mensagens e a parada; a pergunta seguinte não estava escrita no roteiro. Ela foi comunicada à supervisão, sem iniciar outra rodada.
+- **Avaliar a realização em linguagem:** Os ensaios com Qwen local, de pesos congelados, distinguem localizar a fonte, ler seu valor e compor a consequência correta. Uma demonstração das consequências de dois caminhos elevou de 2/20 para 4/20 as decisões corretas nas duas ordens das alternativas, apenas quando a evidência já bastava. Isso não demonstra aprendizado dos pesos, diálogo autônomo ou melhoria geral de memória conversacional.
+
+**O que muda na v0.9.1.** A revisão v0.9.1 explicita as condições da equação 42, distingue a invariância do operador da recuperação por similaridade e esclarece a revogação quando há mais de uma cadeia de suporte. Preserva o motor e os resultados da v0.9.
 
 **Direitos da v0.9.1:** todos os direitos reservados. O PDF pode ser baixado para leitura e avaliação científica, conforme o [aviso de direitos](aetlr-t2/LICENCIAMENTO.md). Esta edição não concede licença aberta nem inclui o código de implementação do ETLR Lab, dados brutos ou pesos.
 
@@ -20,7 +31,7 @@ A revisão v0.9.1 explicita as condições da equação 42, distingue a invariâ
 
 **Histórico:** [PDF v0.7](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [v0.3 e materiais históricos no Zenodo](https://zenodo.org/records/24991413).
 
-**English:** [Read the corrected preprint v0.9.1 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Rights and permissions](aetlr-t2/LICENCIAMENTO.md).
+**English:** AETLR-T² studies how contextual relations can be compressed, retrieved and integrated into attention without changing the base model's weights. Its experiments also test cross-session relational composition, scoped feedback, retrospective prioritization and bounded question generation. The results support feasibility in controlled settings, not general conversational improvement or autonomy. [Read the corrected preprint v0.9.1 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Rights and permissions](aetlr-t2/LICENCIAMENTO.md).
 
 ## Chegou pelo artigo científico da AETLR?
 

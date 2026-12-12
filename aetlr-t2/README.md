@@ -8,13 +8,26 @@
 
 **12 de dezembro de 2026 · 34 páginas · Preprint não revisado por pares.**
 
-A v0.9.1 retifica condições da fundamentação matemática sem alterar o motor, os protocolos ou os resultados: domínio binário completo e uniforme na equação 42; distinção entre invariância exterior e endereçamento por cosseno; e vigência de conclusões com uma ou mais cadeias de suporte independentes. Os ensaios sustentam continuidade relacional em domínios controlados, sem demonstrar autonomia, melhoria geral em conversas ou economia global de tokens.
+### Como a AETLR-T² funciona
+
+A AETLR-T² investiga como um Transformer pode preservar o que aprendeu sobre um contexto sem reprocessar toda a conversa nem alterar os pesos do modelo de base. T¹ é o Transformer que realiza a tarefa; T² constitui e organiza a pré-memória. O artigo chama de Conhecimento a articulação funcional entre a memória pertinente e a realização atual.
+
+- **Comprimir, endereçar e reinserir a memória na atenção:** A síntese agrega observações em quatro acumuladores; uma referência contextual explícita ajuda a selecionar o registro persistido. Um adaptador compartilhado de 513 parâmetros transforma a síntese em duas posições de chave e valor por camada. No Tiny de 5.120 parâmetros, a geração acertou 98,70% com pré-memória, 99,12% com contexto integral e 49,09% sem histórico, em 3.072 episódios. Os quatro bytes por contexto medem só o conteúdo comprimido, sem endereços, metadados ou adaptador.
+- **Compor, preservar e revisar relações:** GEN, ARE e RETOMADA testam como guardar uma relação com sua origem, seu escopo e sua vigência, recuperá-la após reiniciar e usá-la como premissa de outra composição. Isso permite mudar o próximo encaminhamento sem reler todo o histórico. Se falta evidência ou há conflito, a bancada pode deixar a decisão pendente. Controles convencionais com informação equivalente igualaram resultados centrais.
+- **Reabrir alternativas após feedback:** No Escopo III, rejeitar uma proposta reabre alternativas sem descartar o contexto que continua válido. Num cenário sintético com cache de 24 entradas, a política de retenção reduziu as recomposições em 75,3% frente à recência. A medida não é economia de tokens nem aceleração ponta a ponta.
+- **Aprender o que guardar pela pós-leitura:** O Escopo IV compara o que muda ao retirar ou combinar fontes. A dupla fita histórica separa o efeito imediato do efeito que só aparece mais tarde. Em retomadas estruturadas, a prioridade adquirida acertou 48/48, empatando com uma regra que já recebia as dependências corretas.
+- **Gerar a próxima investigação:** No ETLR Lab, uma relação resultante de um ciclo torna-se premissa do seguinte. No ensaio A/B, uma instância incorporou a evidência enviada pela outra e derivou a próxima pergunta. O roteiro fixou três mensagens e a parada; a pergunta seguinte não estava escrita no roteiro. Ela foi comunicada à supervisão, sem iniciar outra rodada.
+- **Avaliar a realização em linguagem:** Os ensaios com Qwen local, de pesos congelados, distinguem localizar a fonte, ler seu valor e compor a consequência correta. Uma demonstração das consequências de dois caminhos elevou de 2/20 para 4/20 as decisões corretas nas duas ordens das alternativas, apenas quando a evidência já bastava. Isso não demonstra aprendizado dos pesos, diálogo autônomo ou melhoria geral de memória conversacional.
+
+**Retificação.** A v0.9.1 retifica condições da fundamentação matemática sem alterar o motor, os protocolos ou os resultados: domínio binário completo e uniforme na equação 42; distinção entre invariância exterior e endereçamento por cosseno; e vigência de conclusões com uma ou mais cadeias de suporte independentes. Os ensaios sustentam continuidade relacional em domínios controlados, sem demonstrar autonomia, melhoria geral em conversas ou economia global de tokens.
 
 **Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.9.1, 12 dez. 2026. 34 p. O DOI da v0.9 não identifica esta retificação.
 
 SHA-256 do PDF: `90d3ebdccf00d2a344029dc14ee0d89cb35d267fbe2e07b9292d31bae5eee697`.
 
 **Histórico:** [PDF v0.7](AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [v0.9 no Zenodo](https://doi.org/10.5281/zenodo.25132602).
+
+**English:** AETLR-T² studies how contextual relations can be compressed, retrieved and integrated into attention without changing the base model's weights. Its experiments also test cross-session relational composition, scoped feedback, retrospective prioritization and bounded question generation. The results support feasibility in controlled settings, not general conversational improvement or autonomy.
 
 ## Materiais científicos — versão anterior v0.3
 
@@ -58,7 +71,7 @@ python enderecamento.py
 
 Ambiente registrado: Python 3.13.5, PyTorch 2.10.0+cpu e NumPy 2.3.5. A auditoria v0.3 registra a reconstrução de `experimento_int.py`, a reexecução das três sementes INT/ADDR e a exclusão de quatro métricas secundárias sem protocolo recuperado. Compare com os JSONs de `historico/`. Para a TINY-01, extraia o respectivo ZIP e execute `python demo.py --list`; consulte o README original para reproduzir o treinamento. A reproducibilidade exata em outros ambientes não é garantida.
 
-## Resultados de continuidade e feedback (v0.7)
+## Resultados complementares de continuidade e feedback
 
 | Ensaio | Resultado delimitado |
 |---|---|
