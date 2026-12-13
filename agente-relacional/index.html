@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Da relação aprendida à próxima pergunta · A+ETLR</title>
+<link rel="canonical" href="https://aksanafr.github.io/ETLR/agente-relacional/">
+<meta name="description" content="Manuscrito de Ravena Bazzotti Minussi sobre um agente local baseado na Fusão A+ETLR. Método, resultados controlados e protocolo de avaliação.">
+<meta property="og:title" content="A+ETLR · Agente Relacional">
+<meta property="og:description" content="Da relação aprendida à próxima pergunta. Manuscrito v0.5, 18 páginas.">
+<style>body{margin:0;background:#f7f5f0;color:#202d35;font:19px/1.7 system-ui,sans-serif}header,main,footer{max-width:850px;margin:auto;padding:clamp(1rem,4vw,2.3rem)}h1{font:600 clamp(2rem,5vw,3.5rem)/1.2 Georgia,serif;margin:.2em 0}h2{font:600 1.55rem/1.4 Georgia,serif;margin:1.3em 0 .5em}.meta,.label{font-weight:600}.subtitle{font:1.25rem/1.5 Georgia,serif}.card{padding:1rem 1.25rem;border:1px solid #b3bdc4;border-radius:.5rem}.acoes{display:flex;gap:.8rem 1.1rem;align-items:center;flex-wrap:wrap}.button{padding:.7rem 1rem;min-height:44px;box-sizing:border-box}.skip{position:absolute;left:-10000px}.skip:focus{left:1em;top:1em;padding:.5em}code{overflow-wrap:anywhere}a{color:#185b77}.card p:first-child{margin-top:0}footer{border-top:1px solid #8496a6}</style>
+<style id="etlr-reading-style">
+@media screen {
+html { --reading-size:19px; font-size:var(--reading-size); scroll-behavior:auto; }
+:root{--read-bg:#232527;--read-surface:#2b2e30;--read-ink:#d6d3cc;--read-muted:#c4c1ba;--read-link:#cad4d9;--read-line:#737b80;--read-focus:#c2d2dc;color-scheme:dark;}
+:root[data-reading-theme="light"]{--read-bg:#dedbd3;--read-surface:#d2cfc7;--read-ink:#26282a;--read-muted:#36393b;--read-link:#203e50;--read-line:#64696b;--read-focus:#294b60;color-scheme:light;}
+:root[data-reading-theme="contrast"]{--read-bg:#111111;--read-surface:#191919;--read-ink:#f0ede6;--read-muted:#e0ddd6;--read-link:#d0e2ed;--read-line:#a5adb0;--read-focus:#dfebf2;color-scheme:dark;}
+
+:root { --ink:var(--read-ink);--green:var(--read-link);--line:var(--read-line);--paper:var(--read-bg);--wash:var(--read-bg); }
+body { background:var(--read-bg)!important;color:var(--read-ink)!important;font-size:1rem!important;line-height:1.8!important; }
+main,header,footer { background:var(--read-bg)!important;color:var(--read-ink)!important; }
+header,footer,nav,.meta,.label { font-size:1rem!important;line-height:1.75!important; }
+.meta,.label { color:var(--read-muted)!important;letter-spacing:.03em!important; }
+h1,h2,h3,h4,h5,h6,strong,summary { color:var(--read-ink)!important; }
+h1 { line-height:1.35!important;letter-spacing:normal!important; }
+h2,h3,h4 { line-height:1.5!important; }
+nav,.card,.notice,pre,code,p.formula,th,tr:nth-child(even) { background:var(--read-surface)!important;color:var(--read-ink)!important;border-color:var(--read-line)!important; }
+td,th,table,.scroll,blockquote,footer { border-color:var(--read-line)!important; }
+table { font-size:1rem!important;line-height:1.75!important; }
+td,th { color:var(--read-ink)!important; }
+a,header a,footer a,details summary::marker { color:var(--read-link)!important; }
+a { text-decoration:underline;text-underline-offset:.2em; }
+.button { background:var(--read-surface)!important;color:var(--read-link)!important;border:1px solid var(--read-line);padding:12px 18px!important; }
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible { outline:3px solid var(--read-focus)!important;outline-offset:4px!important; }
+a[id]:target+h3,h2:target,h3:target { background:var(--read-surface)!important;outline:1px solid var(--read-line); }
+.skip { background:var(--read-surface)!important;color:var(--read-link)!important; }
+.reading-controls { box-sizing:border-box;max-width:1040px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;color:var(--read-ink);background:var(--read-bg);border-bottom:1px solid var(--read-line);font:1rem/1.6 system-ui,sans-serif; }
+.reading-controls label { display:flex;align-items:center;flex-wrap:wrap;gap:8px; }
+.reading-controls select { box-sizing:border-box;min-height:44px;max-width:100%;font:inherit;padding:6px 10px;border:1px solid var(--read-line);border-radius:4px;background:var(--read-surface);color:var(--read-ink); }
+.reading-controls .reading-hint { flex-basis:100%;margin:0;color:var(--read-muted);font-size:.9rem; }
+}
+@media print { .reading-controls {display:none!important;} }
+</style><script id="etlr-reading-script">
+(function(){
+  var root=document.documentElement;
+  function validTheme(v){return ['dark','light','contrast'].indexOf(v)>=0;}
+  function validSize(v){return ['19px','22px','25px'].indexOf(v)>=0;}
+  try {
+    var theme=localStorage.getItem('etlr-reading-theme');
+    var size=localStorage.getItem('etlr-reading-size');
+    if(validTheme(theme)) root.setAttribute('data-reading-theme',theme);
+    if(validSize(size)) root.style.setProperty('--reading-size',size);
+  }catch(e){}
+  document.addEventListener('DOMContentLoaded',function(){
+    var themes=document.getElementById('reading-theme');
+    var sizes=document.getElementById('reading-size');
+    themes.value=root.getAttribute('data-reading-theme')||'dark';
+    sizes.value=root.style.getPropertyValue('--reading-size')||'19px';
+    themes.addEventListener('change',function(){
+      if(!validTheme(themes.value))return;
+      root.setAttribute('data-reading-theme',themes.value);
+      try{localStorage.setItem('etlr-reading-theme',themes.value);}catch(e){}
+    });
+    sizes.addEventListener('change',function(){
+      if(!validSize(sizes.value))return;
+      root.style.setProperty('--reading-size',sizes.value);
+      try{localStorage.setItem('etlr-reading-size',sizes.value);}catch(e){}
+    });
+  });
+})();
+</script>
+</head><body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="reading-controls" role="region" aria-label="Opções de leitura">
+<label for="reading-theme">Aparência <select id="reading-theme"><option value="dark">Escuro suave</option><option value="light">Claro suave</option><option value="contrast">Alto contraste</option></select></label>
+<label for="reading-size">Texto <select id="reading-size"><option value="19px">Confortável</option><option value="22px">Maior</option><option value="25px">Muito maior</option></select></label>
+<p class="reading-hint">Escolha a aparência e o tamanho mais confortáveis. Sua escolha é mantida neste navegador.</p>
+</div>
+<header><nav aria-label="Publicações relacionadas"><a href="../">Portal ETLR</a> · <a href="../aetlr/">Fundamentos AETLR</a> · <a href="../aetlr-t2/">AETLR-T²</a></nav>
+<p class="label">A+ETLR · Agente Relacional</p>
+<h1>Da relação aprendida à próxima pergunta</h1>
+<p class="subtitle">Um agente local de investigação baseado na Fusão A+ETLR</p>
+<p class="meta">Ravena Bazzotti Minussi · v0.5 · 13 de dezembro de 2026 · 18 páginas · Manuscrito não revisado por pares</p>
+<p class="acoes"><a class="button" href="AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf">Ler o artigo (PDF)</a><a href="AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf#page=2">Começar pelo exemplo</a><a href="#direitos">Direitos</a></p>
+</header>
+<main id="conteudo" tabindex="-1">
+<section aria-labelledby="ramo"><h2 id="ramo">Um novo ramo da ETLR</h2>
+<p>Este trabalho deriva da Fusão ETLR–AETLR e tem um objeto distinto da <a href="../aetlr-t2/">AETLR‑T²</a>. Enquanto aquele artigo investiga a memória contextual em Transformers, este testa como relações adquiridas podem mudar o procedimento de um agente local: o que ele consegue interpretar, o que ainda precisa perguntar e quando já pode parar.</p></section>
+<section aria-labelledby="exemplo"><h2 id="exemplo">Uma pergunta, duas decisões</h2>
+<div class="card"><p>Se Atlas integra o conjunto Farol, o agente pergunta se a peça Vela o bloqueia: a resposta pode mudar a conclusão. Se Atlas <strong>não</strong> integra Farol, a pergunta final é a mesma, mas o bloqueio já não muda o resultado. O agente conclui sem perguntar sobre Vela.</p><p>Esse contraste mostra como uma premissa muda a investigação. O artigo também testa se um procedimento adquirido reaparece depois de fechar e reabrir o sistema.</p></div></section>
+<section aria-labelledby="funciona"><h2 id="funciona">Como funciona</h2>
+<ol><li><strong>Interpretar a frase:</strong> preserva os trechos e identifica relações em português controlado. Um leitor sintático pode sugerir papéis; a sugestão não vira evidência automática.</li><li><strong>Constituir o procedimento:</strong> a regra compatível com os exemplos é composta, verificada e preservada com sua fonte e seu escopo.</li><li><strong>Investigar ou parar:</strong> o motor verifica se uma observação pode mudar a conclusão. Quando precisa de mais de uma pergunta, planeja dentro do orçamento. Se não puder concluir, preserva a pendência.</li><li><strong>Separar apresentação e fatos:</strong> a ordem da explicação pode ser aprendida sem mudar as afirmações, as fontes ou a incerteza. O manuscrito relata o ensaio de bancada dessa etapa.</li></ol></section>
+<section aria-labelledby="evidencia"><h2 id="evidencia">O que os testes sustentam</h2>
+<ul><li>24 pares de casos e 96 retornos conferidos no ensaio de reentrada após reinício.</li><li>32 casos de XOR resolvidos com duas consultas, sem perguntar pelo fato irrelevante; com uma consulta, ficaram pendentes.</li><li>24/24 roteiros de apresentação compostos conforme a referência; um comparador que enumerava todas as ordens empatou.</li></ul>
+<p>Os resultados vêm de cenários controlados. O motor não dependeu de um modelo de linguagem para decidir nesses testes. O artigo não afirma compreensão geral, superioridade sobre outras arquiteturas ou autonomia irrestrita. As seções 6, 11 e 13 descrevem como reconstruir as verificações.</p></section>
+<section aria-labelledby="citar"><h2 id="citar">Como citar</h2><p>MINUSSI, Ravena Bazzotti. <cite>Da relação aprendida à próxima pergunta: Um agente local de investigação baseado na Fusão A+ETLR</cite>. Manuscrito v0.5, 13 dez. 2026. 18 p. Esta edição não tem DOI.</p></section>
+<section id="direitos" aria-labelledby="direitos-titulo"><h2 id="direitos-titulo">Direitos e acesso</h2>
+<p>© 2026 Ravena Bazzotti Minussi. Todos os direitos reservados. O PDF é disponibilizado para leitura e avaliação científica, nos termos do <a href="LICENCIAMENTO.md">aviso de direitos</a>. Código, dados brutos, pesos e conversas privadas não acompanham a publicação.</p></section>
+</main><footer><a href="../">Portal ETLR</a> · <a href="https://github.com/AksanaFR/ETLR/tree/main/agente-relacional">Arquivos no GitHub</a> · <a href="../SHA256SUMS.txt">Integridade dos arquivos (SHA‑256)</a></footer>
+</body></html>

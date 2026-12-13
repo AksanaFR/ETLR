@@ -1,10 +1,28 @@
-# ETLR, AETLR e AETLR-T² — Linhas de investigação relacional
+# ETLR — Linhas de investigação relacional
 
 **Ravena Bazzotti Minussi** · Pesquisadora independente
 
 [Direitos da AETLR-T² v0.9.1: All Rights Reserved](aetlr-t2/LICENCIAMENTO.md) · [Licenças das publicações anteriores e de materiais específicos](LICENSE)
 
 [ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
+
+## A+ETLR — Agente Relacional
+
+**[Da relação aprendida à próxima pergunta (PDF v0.5)](agente-relacional/AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf) · [Página científica](https://aksanafr.github.io/ETLR/agente-relacional/) · [Direitos e avaliação científica](agente-relacional/LICENCIAMENTO.md)**
+
+Ravena Bazzotti Minussi · Manuscrito para avaliação, não revisado por pares · 13 de dezembro de 2026 · 18 páginas.
+
+Uma **linha experimental derivada da ETLR**, baseada na Fusão ETLR–AETLR. Este artigo não substitui a AETLR‑T²: investiga como uma relação aprendida pode transformar o procedimento de um agente local. O protótipo interpreta construções de português controlado, liga as relações às fontes e ao contexto, compõe procedimentos restritos e decide quando perguntar, concluir ou deixar o caso em aberto. O artigo explica o percurso com exemplos antes das equações.
+
+- **Aprender e retomar:** em 24 pares sintéticos, dois históricos distintos mudaram a consequência da mesma resposta após reiniciar; 96 retornos foram verificados.
+- **Planejar perguntas em conjunto:** 32 casos de XOR fecharam com duas consultas, sem perguntar pelo fato irrelevante. Com orçamento de uma consulta, ficaram em aberto.
+- **Aprender a apresentar:** em bancada, o agente compôs uma ordem de explicação ausente do catálogo fixo, preservando conteúdo, fontes e incerteza. Uma busca convencional por todas as ordens empatou.
+
+O núcleo foi testado localmente, sem LLM tomar as decisões. Os resultados são controlados e não demonstram compreensão geral ou superioridade universal. O PDF inclui método, controles e protocolo de avaliação. O código do agente e as memórias privadas não fazem parte desta publicação. **Todos os direitos reservados.** Esta versão não tem DOI.
+
+**Como citar:** MINUSSI, Ravena Bazzotti. *Da relação aprendida à próxima pergunta: Um agente local de investigação baseado na Fusão A+ETLR*. Manuscrito v0.5, 13 dez. 2026. 18 p. Disponível na [página científica](https://aksanafr.github.io/ETLR/agente-relacional/).
+
+**English:** *From a learned relation to the next question: a local investigation agent based on the A+ETLR Fusion.* A distinct ETLR research branch on relational acquisition, persistent procedures, bounded question planning and adaptive presentation in controlled tests. [Read the manuscript in Portuguese](agente-relacional/AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf).
 
 ## AETLR-T² — Transformer de Segunda Ordem Relacional
 
