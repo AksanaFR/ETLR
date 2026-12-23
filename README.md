@@ -2,13 +2,17 @@
 
 **Ravena Bazzotti Minussi** · Pesquisadora independente
 
-[Direitos da AETLR-T² v0.9.1: All Rights Reserved](aetlr-t2/LICENCIAMENTO.md) · [Licenças das publicações anteriores e de materiais específicos](LICENSE)
+## Acervo histórico
+
+A produção anteriormente publicada encontra-se integralmente preservada em [acervo-historico-2026/](acervo-historico-2026/), com as versões originais, seus arquivos de reprodução científica e seus avisos de direitos. Os endereços do portal público e os DOIs permanecem os mesmos. A raiz do repositório está reservada à próxima camada de organização científica.
+
+[Direitos da AETLR-T² v0.9.1: All Rights Reserved](acervo-historico-2026/aetlr-t2/LICENCIAMENTO.md) · [Licenças das publicações anteriores e de materiais específicos](LICENSE)
 
 [ORCID 0009-0002-5522-6982](https://orcid.org/0009-0002-5522-6982) · [Portal de publicações](https://aksanafr.github.io/ETLR/)
 
 ## A+ETLR — Agente Relacional
 
-**[Da relação aprendida à próxima pergunta (PDF v0.5)](agente-relacional/AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf) · [Página científica](https://aksanafr.github.io/ETLR/agente-relacional/) · [Direitos e avaliação científica](agente-relacional/LICENCIAMENTO.md)**
+**[Da relação aprendida à próxima pergunta (PDF v0.5)](acervo-historico-2026/agente-relacional/AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf) · [Página científica](https://aksanafr.github.io/ETLR/agente-relacional/) · [Direitos e avaliação científica](acervo-historico-2026/agente-relacional/LICENCIAMENTO.md)**
 
 Ravena Bazzotti Minussi · Manuscrito para avaliação, não revisado por pares · 13 de dezembro de 2026 · 18 páginas.
 
@@ -22,11 +26,11 @@ O núcleo foi testado localmente, sem LLM tomar as decisões. Os resultados são
 
 **Como citar:** MINUSSI, Ravena Bazzotti. *Da relação aprendida à próxima pergunta: Um agente local de investigação baseado na Fusão A+ETLR*. Manuscrito v0.5, 13 dez. 2026. 18 p. Disponível na [página científica](https://aksanafr.github.io/ETLR/agente-relacional/).
 
-**English:** *From a learned relation to the next question: a local investigation agent based on the A+ETLR Fusion.* A distinct ETLR research branch on relational acquisition, persistent procedures, bounded question planning and adaptive presentation in controlled tests. [Read the manuscript in Portuguese](agente-relacional/AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf).
+**English:** *From a learned relation to the next question: a local investigation agent based on the A+ETLR Fusion.* A distinct ETLR research branch on relational acquisition, persistent procedures, bounded question planning and adaptive presentation in controlled tests. [Read the manuscript in Portuguese](acervo-historico-2026/agente-relacional/AETLR-Fusao-Agente-Relacional-Manuscrito-v0.5.pdf).
 
 ## AETLR-T² — Transformer de Segunda Ordem Relacional
 
-**[Artigo consolidado v0.9.1 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Documentação científica](aetlr-t2/)**
+**[Artigo consolidado v0.9.1 (PDF)](acervo-historico-2026/aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Página científica](https://aksanafr.github.io/ETLR/aetlr-t2/) · [Documentação científica](acervo-historico-2026/aetlr-t2/)**
 
 Ravena Bazzotti Minussi · Preprint · 12 de dezembro de 2026 · 34 páginas · Colaboração instrumental: ChatGPT (OpenAI).
 
@@ -43,19 +47,19 @@ A AETLR-T² investiga como um Transformer pode preservar o que aprendeu sobre um
 
 **O que muda na v0.9.1.** A revisão v0.9.1 explicita as condições da equação 42, distingue a invariância do operador da recuperação por similaridade e esclarece a revogação quando há mais de uma cadeia de suporte. Preserva o motor e os resultados da v0.9.
 
-**Direitos da v0.9.1:** todos os direitos reservados. O PDF pode ser baixado para leitura e avaliação científica, conforme o [aviso de direitos](aetlr-t2/LICENCIAMENTO.md). Esta edição não concede licença aberta nem inclui o código de implementação do ETLR Lab, dados brutos ou pesos.
+**Direitos da v0.9.1:** todos os direitos reservados. O PDF pode ser baixado para leitura e avaliação científica, conforme o [aviso de direitos](acervo-historico-2026/aetlr-t2/LICENCIAMENTO.md). Esta edição não concede licença aberta nem inclui o código de implementação do ETLR Lab, dados brutos ou pesos.
 
 **Como citar:** MINUSSI, Ravena Bazzotti. *Transformer de Segunda Ordem Relacional — AETLR-T²: Uma arquitetura de memória contextual comprimida, endereçamento paramétrico e continuidade relacional em modelos Transformer*. Artigo consolidado v0.9.1, 12 dez. 2026. 34 p. A [v0.9 no Zenodo](https://doi.org/10.5281/zenodo.25132602) tem DOI próprio; esse DOI não identifica a retificação v0.9.1.
 
-**Histórico:** [PDF v0.7](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [v0.3 e materiais históricos no Zenodo](https://zenodo.org/records/24991413).
+**Histórico:** [PDF v0.7](acervo-historico-2026/aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.7.pdf) · [v0.3 e materiais históricos no Zenodo](https://zenodo.org/records/24991413).
 
-**English:** AETLR-T² studies how contextual relations can be compressed, retrieved and integrated into attention without changing the base model's weights. Its experiments also test cross-session relational composition, scoped feedback, retrospective prioritization and bounded question generation. The results support feasibility in controlled settings, not general conversational improvement or autonomy. [Read the corrected preprint v0.9.1 (PDF)](aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Rights and permissions](aetlr-t2/LICENCIAMENTO.md).
+**English:** AETLR-T² studies how contextual relations can be compressed, retrieved and integrated into attention without changing the base model's weights. Its experiments also test cross-session relational composition, scoped feedback, retrospective prioritization and bounded question generation. The results support feasibility in controlled settings, not general conversational improvement or autonomy. [Read the corrected preprint v0.9.1 (PDF)](acervo-historico-2026/aetlr-t2/AETLR-T2-Artigo-Consolidado-v0.9.1.pdf) · [Rights and permissions](acervo-historico-2026/aetlr-t2/LICENCIAMENTO.md).
 
 ## Chegou pelo artigo científico da AETLR?
 
 Se você chegou a este repositório pela URL indicada no preprint **Álgebra Espaço–Tempo Lógico Relacional (AETLR), versão v7**, este é o ponto de entrada para consultar os materiais científicos públicos, os códigos de verificação, os dados e as instruções de reprodução.
 
-**[Acessar a pasta AETLR](aetlr/) · [Experimentos e códigos públicos](aetlr/reproducibilidade/) · [Artigo v7 no Zenodo](https://doi.org/10.5281/zenodo.24977314)**
+**[Acessar a pasta AETLR](acervo-historico-2026/aetlr/) · [Experimentos e códigos públicos](acervo-historico-2026/aetlr/reproducibilidade/) · [Artigo v7 no Zenodo](https://doi.org/10.5281/zenodo.24977314)**
 
 | Material para reprodução | Acesso à versão científica permanente | Execução |
 |---|---|---|
@@ -70,7 +74,7 @@ A **ETLR** constitui a base teórica, filosófica e ontológica da investigaçã
 
 A **AETLR** desenvolve a investigação lógico-matemática e generativa desses fundamentos, articulando álgebra, geometria, cálculo, lógica e combinatória. As duas linhas possuem publicações e identidades científicas próprias, embora compartilhem a mesma fundamentação investigativa. A base teórica da ETLR oferece o contexto conceitual; a verificação dos resultados formais da AETLR pode ser realizada diretamente a partir do artigo e dos pacotes públicos acima.
 
-**For readers arriving from the AETLR preprint:** [public code and reproducibility materials](aetlr/reproducibilidade/). ETLR provides the theoretical, philosophical and ontological foundation; AETLR develops its logical-mathematical and generative investigation.
+**For readers arriving from the AETLR preprint:** [public code and reproducibility materials](acervo-historico-2026/aetlr/reproducibilidade/). ETLR provides the theoretical, philosophical and ontological foundation; AETLR develops its logical-mathematical and generative investigation.
 
 ---
 
@@ -94,7 +98,7 @@ A investigação distingue resultados matemáticos, interpretação ontológica 
 
 - [Acessar a publicação oficial v7](https://doi.org/10.5281/zenodo.24977314)
 - [Página científica da AETLR](https://aksanafr.github.io/ETLR/aetlr/)
-- [Histórico: artigo candidato v0.3 (PDF)](aetlr/AETLR-Artigo-Candidato-v0.3.pdf)
+- [Histórico: artigo candidato v0.3 (PDF)](acervo-historico-2026/aetlr/AETLR-Artigo-Candidato-v0.3.pdf)
 
 **Como citar:** MINUSSI, Ravena Bazzotti. *Álgebra Espaço–Tempo Lógico Relacional: Uma investigação da gênese constitutiva da matemática a partir da totalidade espaço–indivíduo*. Versão v7. Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.24977314.
 
@@ -305,7 +309,7 @@ Idealizadora e autora da ETLR, dedica-se à investigação das possíveis condi�
 
 ## 13. Licenciamento — ETLR, AETLR e AETLR-T²
 
-A **AETLR-T² v0.9.1** segue o [aviso específico de todos os direitos reservados](aetlr-t2/LICENCIAMENTO.md), não a licença Creative Commons das edições abaixo. Licenças e permissões anteriormente concedidas permanecem válidas nos seus próprios termos.
+A **AETLR-T² v0.9.1** segue o [aviso específico de todos os direitos reservados](acervo-historico-2026/aetlr-t2/LICENCIAMENTO.md), não a licença Creative Commons das edições abaixo. Licenças e permissões anteriormente concedidas permanecem válidas nos seus próprios termos.
 
 **© 2026 Ravena Bazzotti Minussi.**
 
@@ -327,7 +331,7 @@ O pacote de reprodução científica SAT-01.3-CLOSE permanece público para conf
 - [Aviso de licença do repositório](LICENSE)
 - [Texto jurídico oficial CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode)
 - [Resumo oficial em português](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br)
-- [Licença específica do experimento ETLR-MO-02](experiments/ETLR-MO-02/LICENSE)
+- [Licença específica do experimento ETLR-MO-02](acervo-historico-2026/experiments/ETLR-MO-02/LICENSE)
 
 As condições específicas e os direitos validamente concedidos nas edições anteriores são preservados. Para usos adicionais que dependam de autorização, consultar a titular dos direitos.
 
@@ -353,7 +357,7 @@ The program remains open to academic dialogue, critical examination, comparative
 
 **Publication language:** Brazilian Portuguese
 
-**AETLR-T² v0.9.1:** [All rights reserved](aetlr-t2/LICENCIAMENTO.md). **Content license for prior ETLR and AETLR works:** [CC BY-NC-ND 4.0](LICENSE). Software, third-party materials and other excluded resources are governed by their own terms.
+**AETLR-T² v0.9.1:** [All rights reserved](acervo-historico-2026/aetlr-t2/LICENCIAMENTO.md). **Content license for prior ETLR and AETLR works:** [CC BY-NC-ND 4.0](LICENSE). Software, third-party materials and other excluded resources are governed by their own terms.
 
 **DOI:** https://doi.org/10.5281/zenodo.24891577
 
